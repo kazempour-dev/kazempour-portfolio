@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% load i18n %}{% block content %}{% translate 'No published projects yet.' as no_projects %}<header class="page-header"><p class="eyebrow">{% translate 'WORK' %}</p><h1>{% translate 'Projects' %}</h1></header>{% include 'portfolio/project_cards.html' with projects=projects empty_text=no_projects %}{% endblock %}

@@ -1,0 +1,62 @@
+{% load static i18n i18n_extras %}
+{% get_current_language as CURRENT_LANGUAGE %}
+{% get_current_language_bidi as LANGUAGE_BIDI %}
+<!doctype html>
+<html lang="{{ CURRENT_LANGUAGE }}" dir="{% if LANGUAGE_BIDI %}rtl{% else %}ltr{% endif %}"{% if site_settings %} data-accent="{{ site_settings.accent_color }}"{% endif %}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070d18">
+  <title>{% if meta.title %}{{ meta.title }}{% else %}{% block title %}{% if site_settings.display_site_title.text %}{{ site_settings.display_site_title.text }}{% else %}{% translate 'Portfolio' %}{% endif %}{% endblock %}{% endif %}</title>
+  {% if meta.description %}<meta name="description" content="{{ meta.description }}">{% endif %}
+  {% if meta.index and seo %}<link rel="canonical" href="{{ seo.canonical }}">
+  {% for code, url in seo.alternates %}<link rel="alternate" hreflang="{{ code }}" href="{{ url }}">
+  {% endfor %}<link rel="alternate" hreflang="x-default" href="{{ seo.default }}">
+  <meta property="og:type" content="{{ meta.kind }}">
+  <meta property="og:url" content="{{ seo.canonical }}">
+  <meta property="og:title" content="{{ meta.title }}">
+  {% if meta.description %}<meta property="og:description" content="{{ meta.description }}">{% endif %}
+  <meta property="og:image" content="{% if meta.image %}{{ meta.image }}{% else %}{{ seo.card }}{% endif %}">
+  {% if not meta.image %}<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">{% endif %}
+  <meta property="og:locale" content="{{ seo.locale }}">
+  {% for locale in seo.other_locales %}<meta property="og:locale:alternate" content="{{ locale }}">
+  {% endfor %}<meta name="twitter:card" content="summary_large_image">
+  {% else %}<meta name="robots" content="noindex">
+  {% endif %}<link rel="icon" href="{% static 'favicon.ico' %}" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="{% static 'img/icon-192.png' %}" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="{% static 'img/apple-touch-icon.png' %}">
+  <link rel="manifest" href="{% url 'web_manifest' %}">
+  <link rel="preload" href="{% static 'fonts/' %}{% if LANGUAGE_BIDI %}Vazirmatn{% else %}Inter{% endif %}-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{% static 'css/site.css' %}?v=20261221-1">
+  <script src="{% static 'js/language-menu.js' %}" defer></script>
+  <script src="{% static 'js/motion.js' %}?v=20261221-1" defer></script>
+  {% if person_schema %}<script type="application/ld+json">{{ person_schema|safe }}</script>{% endif %}
+</head>
+<body>
+  <a class="skip-link" href="#main-content">{% translate 'Skip to content' %}</a>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="{% url 'home' %}"{% if site_settings.display_site_title.text %} lang="{{ site_settings.display_site_title.language }}" dir="{{ site_settings.display_site_title.direction }}">{{ site_settings.display_site_title.text }}{% else %}>{% translate 'My Portfolio' %}{% endif %}</a>
+      <nav class="main-nav" aria-label="{% translate 'Main navigation' %}">
+        {% main_menu site_settings as menu_items %}{% for item in menu_items %}<a href="{% url item.url_name %}">{{ item.label }}</a>
+        {% endfor %}
+      </nav>
+      <details class="language-menu">
+        <summary aria-label="{% translate 'Choose language' %}">
+          <span class="language-current" lang="{{ CURRENT_LANGUAGE }}">{% if CURRENT_LANGUAGE == 'en' %}English{% elif CURRENT_LANGUAGE == 'fa' %}فارسی{% elif CURRENT_LANGUAGE == 'de' %}Deutsch{% else %}Français{% endif %}</span>
+          <span class="language-chevron" aria-hidden="true">⌄</span>
+        </summary>
+        <ul class="language-options" aria-label="{% translate 'Choose language' %}">
+          <li><a lang="fr" hreflang="fr" {% if CURRENT_LANGUAGE == 'fr' or CURRENT_LANGUAGE == 'fr-ch' %}aria-current="true"{% endif %} href="{% localized_url request.path 'fr' %}">Français</a></li>
+          <li><a lang="en" hreflang="en" {% if CURRENT_LANGUAGE == 'en' %}aria-current="true"{% endif %} href="{% localized_url request.path 'en' %}">English</a></li>
+          <li><a lang="fa" hreflang="fa" {% if CURRENT_LANGUAGE == 'fa' %}aria-current="true"{% endif %} href="{% localized_url request.path 'fa' %}">فارسی</a></li>
+          <li><a lang="de" hreflang="de" {% if CURRENT_LANGUAGE == 'de' %}aria-current="true"{% endif %} href="{% localized_url request.path 'de' %}">Deutsch</a></li>
+        </ul>
+      </details>
+    </div>
+  </header>
+  <main id="main-content" class="container">{% block content %}{% endblock %}</main>
+  {% block after_main %}{% endblock %}
+  <footer class="site-footer"><div class="earth" aria-hidden="true"><div class="globe"><div class="turn"><i class="home-light"></i><i class="home-light"></i></div></div></div><div class="container"{% if site_settings.display_footer_text.text %} lang="{{ site_settings.display_footer_text.language }}" dir="{{ site_settings.display_footer_text.direction }}">{{ site_settings.display_footer_text.text }}{% else %}>{% translate 'Personal portfolio' %}{% endif %}</div></footer>
+</body>
+</html>

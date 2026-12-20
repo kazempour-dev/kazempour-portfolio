@@ -1,0 +1,4 @@
+{% load i18n %}{% if story_blocks %}<section class="story" id="story">
+<svg class="cable" aria-hidden="true"><path class="cable-bed"/></svg>
+{% include 'portfolio/content_blocks_secure.html' with blocks=story_blocks %}
+</section>{% endif %}

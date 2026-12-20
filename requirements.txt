@@ -1,0 +1,5 @@
+Django>=6.0,<6.1
+Pillow>=13,<14
+psycopg[binary]>=3.2,<4
+polib>=1.2,<2
+gunicorn>=23,<24

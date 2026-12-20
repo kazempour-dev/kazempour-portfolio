@@ -1,0 +1,6 @@
+{% extends 'base.html' %}{% load i18n %}{% block content %}<header class="page-header"><h1>{% translate 'My journey' %}</h1></header>
+{% include 'portfolio/story.html' %}
+{% if profile.display_biography.text %}<section class="prose reveal"><h2>{% translate 'Biography' %}</h2><p lang="{{ profile.display_biography.language }}" dir="{{ profile.display_biography.direction }}">{{ profile.display_biography.text|linebreaksbr }}</p></section>{% endif %}
+{% if profile.display_learning_path.text %}<section class="prose reveal"><h2>{% translate 'Learning path' %}</h2><p lang="{{ profile.display_learning_path.language }}" dir="{{ profile.display_learning_path.direction }}">{{ profile.display_learning_path.text|linebreaksbr }}</p></section>{% endif %}
+{% if profile.display_education.text %}<section class="prose reveal"><h2>{% translate 'Education' %}</h2><p lang="{{ profile.display_education.language }}" dir="{{ profile.display_education.direction }}">{{ profile.display_education.text|linebreaksbr }}</p></section>{% endif %}
+{% include 'portfolio/skills.html' %}{% endblock %}

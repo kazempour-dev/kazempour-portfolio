@@ -1,0 +1,6 @@
+{% extends "admin/change_form.html" %}
+{% load i18n %}
+{% block content %}
+  {% if editor_guidance %}<aside class="admin-editor-guidance" aria-label="{% translate 'Editing guidance' %}"><strong>{{ editor_guidance.title }}</strong><p>{{ editor_guidance.message }}</p><a href="{% url 'admin_site_guide' %}#{{ editor_guidance.anchor }}">{% translate "Read the related guide" %}</a></aside>{% endif %}
+  {{ block.super }}
+{% endblock %}

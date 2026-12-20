@@ -1,0 +1,34 @@
+{% extends "admin/index.html" %}
+{% load i18n %}
+{% block content %}
+  <section class="admin-task-panel" aria-labelledby="site-tasks-title">
+    <h2 id="site-tasks-title">{% translate "What do you want to do?" %}</h2>
+    <div class="admin-task-grid">
+      {% if admin_dashboard.project_add_url %}<a class="admin-task" href="{{ admin_dashboard.project_add_url }}"><svg class="task-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><strong>{% translate "Add a project" %}</strong><span>{% translate "Write it privately, preview it, then publish it" %}</span></a>{% endif %}
+      {% if admin_dashboard.contact_add_url %}<a class="admin-task" href="{{ admin_dashboard.contact_add_url }}"><svg class="task-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg><strong>{% translate "Add an email or link" %}</strong><span>{% translate "It appears on the contact page" %}</span></a>{% endif %}
+      {% if admin_dashboard.profile_url %}<a class="admin-task" href="{{ admin_dashboard.profile_url }}"><svg class="task-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg><strong>{% translate "Edit my introduction" %}</strong><span>{% translate "Name, portrait and the text of the home page" %}</span></a>{% endif %}
+      {% if admin_dashboard.media_add_url %}<a class="admin-task" href="{{ admin_dashboard.media_add_url }}"><svg class="task-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 16l5-5 4 4 3-3 6 5"/><circle cx="16" cy="9" r="1.5"/></svg><strong>{% translate "Upload a photo or video" %}</strong><span>{% translate "Then use it in a content block" %}</span></a>{% endif %}
+      {% if admin_dashboard.skill_list_url %}<a class="admin-task" href="{{ admin_dashboard.skill_list_url }}"><svg class="task-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M4 12h16M4 17h7"/></svg><strong>{% translate "Edit my skills" %}</strong><span>{% translate "They appear on the about page" %}</span></a>{% endif %}
+      {% if admin_dashboard.project_list_url %}<a class="admin-task" href="{{ admin_dashboard.project_list_url }}"><svg class="task-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v6H4zM4 14h16v5H4z"/></svg><strong>{% translate "See all projects" %}</strong><span>{% translate "Edit, translate or take a project offline" %}</span></a>{% endif %}
+    </div>
+  </section>
+  {% if admin_dashboard.needs_contact or admin_dashboard.needs_skills or admin_dashboard.waiting %}
+  <section class="admin-next" aria-labelledby="next-title">
+    <h2 id="next-title">{% translate "Still to finish" %}</h2>
+    <ul>
+      {% if admin_dashboard.needs_contact %}<li><a href="{{ admin_dashboard.contact_add_url }}">{% translate "Visitors cannot contact you yet. Add an email or link." %}</a></li>{% endif %}
+      {% if admin_dashboard.needs_skills %}<li><a href="{{ admin_dashboard.skill_add_url }}">{% translate "Your skills list is empty. Add the first one." %}</a></li>{% endif %}
+      {% for project in admin_dashboard.waiting %}<li><a href="{% url 'admin:portfolio_project_change' project.pk %}">{{ project.title }}</a> <span class="publish-state">{% if project.status == 'published' %}{% translate "Changes not published" %}{% else %}{% translate "Private draft" %}{% endif %}</span></li>{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+  {% if admin_dashboard.visits %}{% with visits=admin_dashboard.visits %}
+  <section class="admin-next admin-visits" aria-labelledby="visits-title">
+    <h2 id="visits-title">{% translate "Visitors in the last 30 days" %}: {{ visits.total }}</h2>
+    {% if visits.pages %}<div class="visit-columns"><div><h3>{% translate "Most visited pages" %}</h3><ul>{% for row in visits.pages %}<li><span dir="ltr">{{ row.path }}</span> <strong>{{ row.total }}</strong></li>{% endfor %}</ul></div>
+    <div><h3>{% translate "Arrived from" %}</h3><ul>{% for row in visits.sources %}<li><span dir="ltr">{{ row.referrer }}</span> <strong>{{ row.total }}</strong></li>{% empty %}<li>{% translate "Direct visits only so far." %}</li>{% endfor %}</ul></div></div>
+    {% else %}<p>{% translate "No visits counted yet. Your own visits while logged in are not counted." %}</p>{% endif %}
+    <p class="visit-note"><a href="{{ visits.url }}">{% translate "All visits by day" %}</a> · {% translate "Anonymous totals: no IP address or cookie is stored." %}</p>
+  </section>{% endwith %}{% endif %}
+  {{ block.super }}
+{% endblock %}

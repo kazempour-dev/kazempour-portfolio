@@ -1,0 +1,13 @@
+{% extends "admin/submit_line.html" %}
+{% load i18n admin_urls %}
+{% block submit-row %}
+{% if show_save %}
+  <span class="publish-state {% if original.status == 'published' %}is-public{% endif %}">{% if original.status == 'published' %}{% translate "Public on the site" %}{% else %}{% translate "Private draft" %}{% endif %}</span>
+  <input type="submit" value="{% translate 'Save as a private draft' %}" name="_save">
+  <input type="submit" value="{% translate 'Save and preview' %}" name="_preview">
+  <input type="submit" value="{% if original.status == 'published' %}{% translate 'Publish changes' %}{% else %}{% translate 'Publish' %}{% endif %}" class="default" name="_publish">
+  {% if original.status == 'published' %}<input type="submit" value="{% translate 'Take offline' %}" class="quiet-button" name="_unpublish">{% endif %}
+{% endif %}
+{% if show_close %}{% url opts|admin_urlname:'changelist' as changelist_url %}<a role="button" href="{% add_preserved_filters changelist_url %}" class="closelink">{% translate 'Close' %}</a>{% endif %}
+{% if show_delete_link and original %}{% url opts|admin_urlname:'delete' original.pk|admin_urlquote as delete_url %}<a role="button" href="{% add_preserved_filters delete_url %}" class="deletelink">{% translate "Delete" %}</a>{% endif %}
+{% endblock %}

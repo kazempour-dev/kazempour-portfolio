@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+db.sqlite3
+media/
+staticfiles/
+.pytest_cache/
+# Local working folders and copies (not part of the site)
+backups/
+design-preview/
+kazempour-content/
+kazempour-story-update/
+screenshots/
+*.sqlite3
+*.sqlite3-journal

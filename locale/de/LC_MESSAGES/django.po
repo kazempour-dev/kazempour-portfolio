@@ -1,0 +1,1143 @@
+#
+msgid ""
+msgstr ""
+"Language: de\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Portfolio"
+msgstr "Portfolio"
+
+msgid "Portfolio administration"
+msgstr "Portfolioverwaltung"
+
+msgid "Site content"
+msgstr "Website-Inhalt"
+
+msgid "Personal portfolio"
+msgstr "Persönliches Portfolio"
+
+msgid "Skip to content"
+msgstr "Zum Inhalt"
+
+msgid "My Portfolio"
+msgstr "Mein Portfolio"
+
+msgid "Main navigation"
+msgstr "Hauptnavigation"
+
+msgid "Home"
+msgstr "Startseite"
+
+msgid "About"
+msgstr "Über mich"
+
+msgid "Projects"
+msgstr "Projekte"
+
+msgid "Contact"
+msgstr "Kontakt"
+
+msgid "Choose language"
+msgstr "Sprache wählen"
+
+msgid "Personal portfolio · built with Django"
+msgstr "Personal portfolio · built with Django"
+
+msgid "STUDENT PORTFOLIO"
+msgstr "STUDENTENPORTFOLIO"
+
+msgid "Welcome to my portfolio"
+msgstr "Willkommen in meinem Portfolio"
+
+msgid "Add your introduction in Django administration."
+msgstr "Fügen Sie Ihre Vorstellung in der Django-Verwaltung hinzu."
+
+msgid "View projects"
+msgstr "Meine Projekte ansehen"
+
+msgid "Portrait of %(name)s"
+msgstr "Porträt von %(name)s"
+
+msgid "No featured published projects yet."
+msgstr "Noch keine ausgewählten veröffentlichten Projekte."
+
+msgid "SELECTION"
+msgstr "SELECTION"
+
+msgid "Featured projects"
+msgstr "Ausgewählte Projekte"
+
+msgid "Read the case study"
+msgstr "Fallstudie lesen"
+
+msgid "ABOUT"
+msgstr "ÜBER MICH"
+
+msgid "My journey"
+msgstr "Mein Weg"
+
+msgid "Biography"
+msgstr "Biografie"
+
+msgid "Learning path"
+msgstr "Lernweg"
+
+msgid "Education"
+msgstr "Ausbildung"
+
+msgid "Skills"
+msgstr "Fähigkeiten"
+
+msgid "Add your skills in administration."
+msgstr "Add your skills in administration."
+
+msgid "No published projects yet."
+msgstr "Noch keine veröffentlichten Projekte."
+
+msgid "WORK"
+msgstr "ARBEITEN"
+
+msgid ""
+"Every project explains the problem, the construction and the technical "
+"choices."
+msgstr ""
+"Every project explains the problem, the construction and the technical "
+"choices."
+
+msgid "Administrator preview — this project is not necessarily public."
+msgstr ""
+"Administratorvorschau — dieses Projekt ist nicht unbedingt öffentlich."
+
+msgid "CASE STUDY"
+msgstr "FALLSTUDIE"
+
+msgid "The problem"
+msgstr "Das Problem"
+
+msgid "How I built it"
+msgstr "Wie ich es gebaut habe"
+
+msgid "Technical decision"
+msgstr "Technische Entscheidung"
+
+msgid "Outcome and learning"
+msgstr "Ergebnis und Erkenntnisse"
+
+msgid "View code"
+msgstr "Code ansehen"
+
+msgid "View demo"
+msgstr "Demo ansehen"
+
+msgid "Contact me"
+msgstr "Kontakt aufnehmen"
+
+msgid "Use one of the channels below."
+msgstr "Nutzen Sie einen der folgenden Kanäle."
+
+msgid "No public contact method has been added yet."
+msgstr "Es wurde noch keine öffentliche Kontaktmöglichkeit hinzugefügt."
+
+msgid "A POST request is required."
+msgstr "Eine POST-Anfrage ist erforderlich."
+
+msgid "Unsupported language."
+msgstr "Nicht unterstützte Sprache."
+
+msgid "Identity and image"
+msgstr "Identität und Bild"
+
+msgid "French content"
+msgstr "Französischer Inhalt"
+
+msgid "English content"
+msgstr "Englischer Inhalt"
+
+msgid "Persian content"
+msgstr "Persischer Inhalt"
+
+msgid "German content"
+msgstr "Deutscher Inhalt"
+
+msgid "Ordering"
+msgstr "Reihenfolge"
+
+msgid "Shared link"
+msgstr "Gemeinsamer Link"
+
+msgid "Shared media and links"
+msgstr "Gemeinsame Medien und Links"
+
+msgid "Publication"
+msgstr "Veröffentlichung"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Tagline (French)"
+msgstr "Kurzvorstellung (Französisch)"
+
+msgid "Tagline (English)"
+msgstr "Kurzvorstellung (Englisch)"
+
+msgid "Tagline (Persian)"
+msgstr "Kurzvorstellung (Persisch)"
+
+msgid "Tagline (German)"
+msgstr "Kurzvorstellung (Deutsch)"
+
+msgid "Portrait"
+msgstr "Porträt"
+
+msgid "Biography (French)"
+msgstr "Biografie (Französisch)"
+
+msgid "Biography (English)"
+msgstr "Biografie (Englisch)"
+
+msgid "Biography (Persian)"
+msgstr "Biografie (Persisch)"
+
+msgid "Biography (German)"
+msgstr "Biografie (Deutsch)"
+
+msgid "Learning path (French)"
+msgstr "Lernweg (Französisch)"
+
+msgid "Learning path (English)"
+msgstr "Lernweg (Englisch)"
+
+msgid "Learning path (Persian)"
+msgstr "Lernweg (Persisch)"
+
+msgid "Learning path (German)"
+msgstr "Lernweg (Deutsch)"
+
+msgid "Education (French)"
+msgstr "Ausbildung (Französisch)"
+
+msgid "Education (English)"
+msgstr "Ausbildung (Englisch)"
+
+msgid "Education (Persian)"
+msgstr "Ausbildung (Persisch)"
+
+msgid "Education (German)"
+msgstr "Ausbildung (Deutsch)"
+
+msgid "Profile"
+msgstr "Profil"
+
+msgid "Skill (French)"
+msgstr "Fähigkeit (Französisch)"
+
+msgid "Skill (English)"
+msgstr "Fähigkeit (Englisch)"
+
+msgid "Skill (Persian)"
+msgstr "Fähigkeit (Persisch)"
+
+msgid "Skill (German)"
+msgstr "Fähigkeit (Deutsch)"
+
+msgid "Category (French)"
+msgstr "Kategorie (Französisch)"
+
+msgid "Category (English)"
+msgstr "Kategorie (Englisch)"
+
+msgid "Category (Persian)"
+msgstr "Kategorie (Persisch)"
+
+msgid "Category (German)"
+msgstr "Kategorie (Deutsch)"
+
+msgid "Order"
+msgstr "Reihenfolge"
+
+msgid "Skill"
+msgstr "Kompetenz"
+
+msgid "Label (French)"
+msgstr "Bezeichnung (Französisch)"
+
+msgid "Label (English)"
+msgstr "Bezeichnung (Englisch)"
+
+msgid "Label (Persian)"
+msgstr "Bezeichnung (Persisch)"
+
+msgid "Label (German)"
+msgstr "Bezeichnung (Deutsch)"
+
+msgid "Link"
+msgstr "Link"
+
+msgid "Contacts"
+msgstr "Kontakte"
+
+msgid "Draft"
+msgstr "Entwurf"
+
+msgid "Published"
+msgstr "Veröffentlicht"
+
+msgid "Title (French)"
+msgstr "Titel (Französisch)"
+
+msgid "Title (English)"
+msgstr "Titel (Englisch)"
+
+msgid "Title (Persian)"
+msgstr "Titel (Persisch)"
+
+msgid "Title (German)"
+msgstr "Titel (Deutsch)"
+
+msgid "Summary (French)"
+msgstr "Zusammenfassung (Französisch)"
+
+msgid "Summary (English)"
+msgstr "Zusammenfassung (Englisch)"
+
+msgid "Summary (Persian)"
+msgstr "Zusammenfassung (Persisch)"
+
+msgid "Summary (German)"
+msgstr "Zusammenfassung (Deutsch)"
+
+msgid "Problem (French)"
+msgstr "Problem (Französisch)"
+
+msgid "Problem (English)"
+msgstr "Problem (Englisch)"
+
+msgid "Problem (Persian)"
+msgstr "Problem (Persisch)"
+
+msgid "Problem (German)"
+msgstr "Problem (Deutsch)"
+
+msgid "Approach (French)"
+msgstr "Vorgehen (Französisch)"
+
+msgid "Approach (English)"
+msgstr "Vorgehen (Englisch)"
+
+msgid "Approach (Persian)"
+msgstr "Vorgehen (Persisch)"
+
+msgid "Approach (German)"
+msgstr "Vorgehen (Deutsch)"
+
+msgid "Technical decision (French)"
+msgstr "Technische Entscheidung (Französisch)"
+
+msgid "Technical decision (English)"
+msgstr "Technische Entscheidung (Englisch)"
+
+msgid "Technical decision (Persian)"
+msgstr "Technische Entscheidung (Persisch)"
+
+msgid "Technical decision (German)"
+msgstr "Technische Entscheidung (Deutsch)"
+
+msgid "Outcome and learning (French)"
+msgstr "Ergebnis und Erkenntnisse (Französisch)"
+
+msgid "Outcome and learning (English)"
+msgstr "Ergebnis und Erkenntnisse (Englisch)"
+
+msgid "Outcome and learning (Persian)"
+msgstr "Ergebnis und Erkenntnisse (Persisch)"
+
+msgid "Outcome and learning (German)"
+msgstr "Ergebnis und Erkenntnisse (Deutsch)"
+
+msgid "Image alternative text (French)"
+msgstr "Alternativtext des Bildes (Französisch)"
+
+msgid "Image alternative text (English)"
+msgstr "Alternativtext des Bildes (Englisch)"
+
+msgid "Image alternative text (Persian)"
+msgstr "Alternativtext des Bildes (Persisch)"
+
+msgid "Image alternative text (German)"
+msgstr "Alternativtext des Bildes (Deutsch)"
+
+msgid "Project"
+msgstr "Projekt"
+
+msgid "Media library"
+msgstr "Medienbibliothek"
+
+msgid "Media"
+msgstr "Medium"
+
+msgid "Media type"
+msgstr "Medientyp"
+
+msgid "File"
+msgstr "Datei"
+
+msgid "Video"
+msgstr "Video"
+
+msgid "Video poster"
+msgstr "Vorschaubild des Videos"
+
+msgid "Alternative text (French)"
+msgstr "Alternativtext (Französisch)"
+
+msgid "Description (French)"
+msgstr "Beschreibung (Französisch)"
+
+msgid "File and validation"
+msgstr "Datei"
+
+msgid ""
+"Images: JPG, JPEG, PNG or WebP up to 8 MB. Videos: MP4 or WebM up to 80 MB."
+msgstr ""
+"Bilder: JPG, JPEG, PNG oder WebP bis 8 MB. Videos: MP4 oder WebM bis 80 MB."
+
+msgid "Not used"
+msgstr "Nicht verwendet"
+
+msgid "Site settings"
+msgstr "Website-Einstellungen"
+
+msgid "Design"
+msgstr "Gestaltung"
+
+msgid "Content blocks"
+msgstr "Inhaltsblöcke"
+
+msgid "Content block"
+msgstr "Inhaltsblock"
+
+msgid "Page"
+msgstr "Seite"
+
+msgid "Block type"
+msgstr "Blocktyp"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Gallery"
+msgstr "Galerie"
+
+msgid "Link button"
+msgstr "Schaltfläche mit Link"
+
+msgid "Visible"
+msgstr "Sichtbar"
+
+msgid "Placement"
+msgstr "Platzierung"
+
+msgid "Text content"
+msgstr "Text"
+
+msgid "Media content"
+msgstr "Medien"
+
+msgid "Button content"
+msgstr "Link der Schaltfläche"
+
+msgid "Button URL"
+msgstr "Adresse der Schaltfläche"
+
+msgid "Translation completion"
+msgstr "Vollständige Übersetzungen"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Draft changes saved"
+msgstr "Entwurf gespeichert"
+
+msgid "Current"
+msgstr "Aktuell"
+
+msgid "Publish saved draft changes"
+msgstr "Gespeicherte Entwürfe veröffentlichen"
+
+msgid "Selected draft changes were published."
+msgstr "Die ausgewählten Entwürfe wurden veröffentlicht."
+
+msgid ""
+"Changes were saved as a private draft. Select the project and use Publish "
+"saved draft changes to publish."
+msgstr ""
+"Changes were saved as a private draft. Select the project and use Publish "
+"saved draft changes to publish."
+
+msgid "Your browser does not support video playback."
+msgstr "Ihr Browser kann dieses Video nicht abspielen."
+
+msgid "Add project"
+msgstr "Add project"
+
+msgid "What do you want to change?"
+msgstr "Was möchten Sie ändern?"
+
+msgid ""
+"Choose a task to open the right form. The guide explains where each change "
+"appears on the public site."
+msgstr ""
+"Choose a task to open the right form. The guide explains where each change "
+"appears on the public site."
+
+msgid "Edit my introduction"
+msgstr "Meine Vorstellung bearbeiten"
+
+msgid "Name, short introduction, portrait and biography"
+msgstr "Name, short introduction, portrait and biography"
+
+msgid "Create the first profile for the home and about pages"
+msgstr "Create the first profile for the home and about pages"
+
+msgid "Add a project"
+msgstr "Projekt hinzufügen"
+
+msgid "Start privately, preview it, then publish it"
+msgstr "Start privately, preview it, then publish it"
+
+msgid "Change a photo or video"
+msgstr "Foto oder Video ändern"
+
+msgid "Upload it to the media library before adding it to a content block"
+msgstr "Upload it to the media library before adding it to a content block"
+
+msgid "Edit a translation"
+msgstr "Übersetzung bearbeiten"
+
+msgid ""
+"Open a project and use the language section for the text you want to edit"
+msgstr ""
+"Open a project and use the language section for the text you want to edit"
+
+msgid "Continue the latest draft"
+msgstr "Letzten Entwurf fortsetzen"
+
+msgid "Re-open the most recently saved private project changes"
+msgstr "Re-open the most recently saved private project changes"
+
+msgid "Open the site management guide"
+msgstr "Leitfaden zur Website-Verwaltung öffnen"
+
+msgid "Editing guidance"
+msgstr "Bearbeitungshilfe"
+
+msgid "Read the related guide"
+msgstr "Zugehörigen Leitfaden lesen"
+
+msgid "Site management guide"
+msgstr "Leitfaden zur Website-Verwaltung"
+
+msgid ""
+"This guide uses the names and buttons that are currently available in your "
+"administration."
+msgstr ""
+"Dieser Leitfaden verwendet die Namen und Schaltflächen Ihrer Verwaltung."
+
+msgid "Change my introduction or portrait"
+msgstr "Meine Vorstellung oder mein Porträt bearbeiten"
+
+msgid ""
+"Start with Profile. Enter the name, portrait and the text in the correct "
+"language section, then choose Save. Profile changes are immediately public "
+"wherever the introduction is shown."
+msgstr ""
+"Öffnen Sie das Profil. Geben Sie Name, Porträt und Text im Reiter der "
+"richtigen Sprache ein und speichern Sie. Änderungen sind sofort öffentlich."
+
+msgid "Open Profile"
+msgstr "Profil öffnen"
+
+msgid "Create, preview and publish a project"
+msgstr "Projekt erstellen, Vorschau ansehen und veröffentlichen"
+
+msgid ""
+"Start with Add project. Write at least the French title and summary, keep "
+"Status as Draft, and choose Save and continue editing. Use View on site to "
+"preview it as an administrator. When ready, open the project list, select "
+"the project and choose Publish saved draft changes."
+msgstr ""
+"Start with Add project. Write at least the French title and summary, keep "
+"Status as Draft, and choose Save and continue editing. Use View on site to "
+"preview it as an administrator. When ready, open the project list, select "
+"the project and choose Publish saved draft changes."
+
+msgid "Add a photo or video and choose its order"
+msgstr "Foto oder Video hinzufügen und Reihenfolge wählen"
+
+msgid ""
+"Start with Media library, choose Image or Video, upload the file and add "
+"alternative text or a caption. Images accept JPG, JPEG, PNG or WebP up to 8 "
+"MB. Videos accept MP4 or WebM up to 80 MB. Then create or edit a Content "
+"block, select the media, set its order, make it visible and publish the "
+"block. Use the up and down buttons in Content blocks to change the order."
+msgstr ""
+"Wählen Sie in der Medienbibliothek Bild oder Video, laden Sie die Datei hoch"
+" und ergänzen Sie eine Beschreibung. Erstellen Sie dann einen Inhaltsblock, "
+"wählen Sie das Medium und veröffentlichen Sie den Block. Mit den Pfeilen "
+"ändern Sie die Reihenfolge."
+
+msgid "Open Media library"
+msgstr "Medienbibliothek öffnen"
+
+msgid "Edit one translation"
+msgstr "Eine Übersetzung bearbeiten"
+
+msgid ""
+"The administration language controls buttons and help only. On a project "
+"form, edit French content, English content, Persian content or German "
+"content independently. Leave a translation blank only when you want the "
+"public site to fall back to the French text."
+msgstr ""
+"Die Sprache der Verwaltung betrifft nur Schaltflächen und Hilfe. Im Formular"
+" hat jede Sprache einen eigenen Reiter. Fehlt eine Übersetzung, zeigt die "
+"Website den französischen Text."
+
+msgid "Open Projects"
+msgstr "Projekte öffnen"
+
+msgid "I cannot see my change on the site"
+msgstr "Ich sehe meine Änderung nicht auf der Website"
+
+msgid ""
+"Check the public page language first. For a project, check Status, use the "
+"administrator preview for a saved draft, and publish the saved draft changes"
+" when ready. For a content block, check its page or project, Visible, "
+"Published and order. A media file appears only after a published visible "
+"content block uses it."
+msgstr ""
+"Prüfen Sie zuerst die Sprache der Seite. Ein als Entwurf gespeichertes "
+"Projekt muss veröffentlicht werden. Ein Block muss sichtbar und "
+"veröffentlicht sein. Medien erscheinen nur in einem veröffentlichten Block."
+
+msgid "Where this appears"
+msgstr "Wo dieser Inhalt erscheint"
+
+msgid ""
+"Use the management guide to check the public location and the next step."
+msgstr ""
+"Use the management guide to check the public location and the next step."
+
+msgid ""
+"This content appears on the home and about pages. Saving a profile changes "
+"the published site immediately."
+msgstr ""
+"Dieser Inhalt erscheint auf der Startseite und der Seite Über mich. "
+"Speichern ändert die Website sofort."
+
+msgid ""
+"A new project stays private while its status is Draft. Changes to a "
+"published project are saved as a private draft until you publish them from "
+"the project list."
+msgstr ""
+"A new project stays private while its status is Draft. Changes to a "
+"published project are saved as a private draft until you publish them from "
+"the project list."
+
+msgid ""
+"This file is kept in the media library. It appears publicly only after a "
+"visible, published content block uses it. Images: JPG, JPEG, PNG or WebP up "
+"to 8 MB; videos: MP4 or WebM up to 80 MB."
+msgstr ""
+"Diese Datei bleibt in der Medienbibliothek. Sie ist erst öffentlich, wenn "
+"ein sichtbarer, veröffentlichter Block sie verwendet."
+
+msgid ""
+"This block appears on the selected page or project only when Visible and "
+"Published are selected. Use Order or the arrow buttons to choose its place."
+msgstr ""
+"Dieser Block erscheint nur, wenn Sichtbar und Veröffentlicht aktiviert sind."
+" Mit den Pfeilen ändern Sie seine Position."
+
+msgid "Draft saved. It is not public yet."
+msgstr "Entwurf gespeichert. Er ist noch nicht öffentlich."
+
+msgid "Preview draft"
+msgstr "Entwurf ansehen"
+
+msgid ""
+"Start with Add project. Write at least the French title and summary, keep "
+"Status as Draft, and choose Save and continue editing. Use View on site to "
+"preview it as an administrator. When ready, change Status to Published and "
+"save. Publish saved draft changes is only for new edits to an already "
+"published project."
+msgstr ""
+"Start with Add project. Write at least the French title and summary, keep "
+"Status as Draft, and choose Save and continue editing. Use View on site to "
+"preview it as an administrator. When ready, change Status to Published and "
+"save. Publish saved draft changes is only for new edits to an already "
+"published project."
+
+msgid ""
+"A short public introduction, for example: a school project that solves a "
+"specific problem."
+msgstr ""
+"Eine kurze öffentliche Vorstellung, zum Beispiel: ein Schulprojekt, das ein "
+"bestimmtes Problem löst."
+
+msgid ""
+"Separate technologies with commas, for example: Django, PostgreSQL, Caddy."
+msgstr ""
+"Trennen Sie Technologien mit Kommas, zum Beispiel: Django, PostgreSQL, "
+"Caddy."
+
+msgid ""
+"Draft is private. Published makes a new project public; edits to an existing"
+" published project remain private until you publish the saved draft changes."
+msgstr ""
+"Draft is private. Published makes a new project public; edits to an existing"
+" published project remain private until you publish the saved draft changes."
+
+msgid ""
+"Image: JPG, JPEG, PNG or WebP up to 8 MB. Video: MP4 or WebM up to 80 MB."
+msgstr ""
+"Bild: JPG, JPEG, PNG oder WebP bis 8 MB. Video: MP4 oder WebM bis 80 MB."
+
+msgid ""
+"Describe what is visible, for example: Screenshot of the project home page."
+msgstr ""
+"Beschreiben Sie, was zu sehen ist, zum Beispiel: Screenshot der "
+"Projektstartseite."
+
+msgid ""
+"Lower numbers appear first. You can also use the arrow buttons after saving."
+msgstr ""
+"Lower numbers appear first. You can also use the arrow buttons after saving."
+
+msgid "Only published, visible blocks can appear on the public site."
+msgstr "Nur veröffentlichte, sichtbare Blöcke erscheinen auf der Website."
+
+msgid "Files and appearance"
+msgstr "Dateien und Aussehen"
+
+msgid "Email"
+msgstr "E-Mail"
+
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "Website"
+msgstr "Website"
+
+msgid "Contact type"
+msgstr "Kontaktart"
+
+msgid "Show on the contact page"
+msgstr "Auf der Kontaktseite anzeigen"
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid ""
+"Type an email address, a phone number, a link, or only your username for "
+"GitHub, LinkedIn, Instagram and Telegram."
+msgstr ""
+"Geben Sie eine E-Mail-Adresse, eine Telefonnummer, einen Link oder bei "
+"GitHub, LinkedIn, Instagram und Telegram nur den Benutzernamen ein."
+
+msgid "Enter a valid email address, for example: name@example.com."
+msgstr ""
+"Geben Sie eine gültige E-Mail-Adresse ein, zum Beispiel: name@example.com."
+
+msgid "Enter a valid phone number, for example: +41 22 000 00 00."
+msgstr ""
+"Geben Sie eine gültige Telefonnummer ein, zum Beispiel: +41 22 000 00 00."
+
+msgid "Enter a valid link, for example: https://example.com."
+msgstr "Geben Sie einen gültigen Link ein, zum Beispiel: https://example.com."
+
+msgid "Technologies"
+msgstr "Technologien"
+
+msgid "Code link"
+msgstr "Link zum Code"
+
+msgid "Demo link"
+msgstr "Link zur Demo"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Show on the home page"
+msgstr "Auf der Startseite anzeigen"
+
+msgid "Published on"
+msgstr "Veröffentlicht am"
+
+msgid "Custom label (optional)"
+msgstr "Eigene Bezeichnung (optional)"
+
+msgid "Leave these empty to show the contact type, such as Email or GitHub."
+msgstr ""
+"Leer lassen, um die Kontaktart anzuzeigen, zum Beispiel E-Mail oder GitHub."
+
+msgid ""
+"This appears on the public contact page as soon as you save it. Turn off "
+"Show on the contact page to hide it without deleting it."
+msgstr ""
+"Dieser Kontakt erscheint nach dem Speichern sofort öffentlich. Deaktivieren "
+"Sie die Anzeige, um ihn auszublenden, ohne ihn zu löschen."
+
+msgid "Technical details"
+msgstr "Technische Details"
+
+msgid "Content"
+msgstr "Inhalt"
+
+msgid ""
+"Leave an empty line between paragraphs. Start a line with ## to make it a "
+"heading."
+msgstr ""
+"Lassen Sie zwischen Absätzen eine Leerzeile. Beginnen Sie eine Zeile mit ## "
+"für eine Überschrift."
+
+msgid ""
+"Lower numbers appear first. Keep 0 for a new block to place it at the end."
+msgstr ""
+"Kleinere Zahlen erscheinen zuerst. Lassen Sie 0 stehen, um einen neuen Block"
+" ans Ende zu setzen."
+
+msgid ""
+"Only the French title and summary are required. Save as a private draft "
+"whenever you like; visitors see nothing new until you choose Publish."
+msgstr ""
+"Nur Titel und Zusammenfassung auf Französisch sind erforderlich. Speichern "
+"Sie jederzeit einen privaten Entwurf; Besucher sehen Änderungen erst nach "
+"der Veröffentlichung."
+
+msgid "The project is now public."
+msgstr "Das Projekt ist jetzt öffentlich."
+
+msgid "View it on the site"
+msgstr "Auf der Website ansehen"
+
+msgid "The project is no longer public."
+msgstr "Das Projekt ist nicht mehr öffentlich."
+
+msgid "Back to editing"
+msgstr "Zurück zur Bearbeitung"
+
+msgid "Public on the site"
+msgstr "Öffentlich auf der Website"
+
+msgid "Private draft"
+msgstr "Privater Entwurf"
+
+msgid "Changes not published"
+msgstr "Änderungen nicht veröffentlicht"
+
+msgid "Save as a private draft"
+msgstr "Als privaten Entwurf speichern"
+
+msgid "Save and preview"
+msgstr "Speichern und Vorschau"
+
+msgid "Publish"
+msgstr "Veröffentlichen"
+
+msgid "Publish changes"
+msgstr "Änderungen veröffentlichen"
+
+msgid "Take offline"
+msgstr "Offline nehmen"
+
+msgid "What do you want to do?"
+msgstr "Was möchten Sie tun?"
+
+msgid "Write it privately, preview it, then publish it"
+msgstr "Privat schreiben, Vorschau ansehen, veröffentlichen"
+
+msgid "Add an email or link"
+msgstr "E-Mail oder Link hinzufügen"
+
+msgid "It appears on the contact page"
+msgstr "Erscheint auf der Kontaktseite"
+
+msgid "Name, portrait and the text of the home page"
+msgstr "Name, Porträt und Text der Startseite"
+
+msgid "Upload a photo or video"
+msgstr "Foto oder Video hochladen"
+
+msgid "Then use it in a content block"
+msgstr "Danach in einem Inhaltsblock verwenden"
+
+msgid "Edit my skills"
+msgstr "Meine Fähigkeiten bearbeiten"
+
+msgid "They appear on the about page"
+msgstr "Sie erscheinen auf der Seite Über mich"
+
+msgid "See all projects"
+msgstr "Alle Projekte ansehen"
+
+msgid "Edit, translate or take a project offline"
+msgstr "Projekt bearbeiten, übersetzen oder offline nehmen"
+
+msgid "Still to finish"
+msgstr "Noch zu erledigen"
+
+msgid "Visitors cannot contact you yet. Add an email or link."
+msgstr ""
+"Besucher können Sie noch nicht kontaktieren. Fügen Sie eine E-Mail oder "
+"einen Link hinzu."
+
+msgid "Your skills list is empty. Add the first one."
+msgstr "Ihre Liste der Fähigkeiten ist leer. Fügen Sie die erste hinzu."
+
+msgid ""
+"Choose Add a project and write at least the French title and summary. Save "
+"and preview shows it only to you. Publish makes it public. Later edits saved"
+" as a private draft stay private until you choose Publish changes. Take "
+"offline hides the project again."
+msgstr ""
+"Wählen Sie Projekt hinzufügen und schreiben Sie mindestens Titel und "
+"Zusammenfassung auf Französisch. Speichern und Vorschau zeigt es nur Ihnen. "
+"Veröffentlichen macht es öffentlich. Spätere Entwürfe bleiben privat, bis "
+"Sie Änderungen veröffentlichen wählen. Offline nehmen blendet das Projekt "
+"wieder aus."
+
+msgid ""
+"Choose the contact type, type your address or username, and save. It appears"
+" on the contact page immediately. Turn off Show on the contact page to hide "
+"it."
+msgstr ""
+"Wählen Sie die Kontaktart, geben Sie Adresse oder Benutzernamen ein und "
+"speichern Sie. Der Kontakt erscheint sofort. Deaktivieren Sie die Anzeige, "
+"um ihn auszublenden."
+
+msgid "Image"
+msgstr "Bild"
+
+msgid "Run"
+msgstr "Ausführen"
+
+msgid "Language"
+msgstr "Sprache"
+
+msgid "Change"
+msgstr "Ändern"
+
+msgid "Accent colour"
+msgstr "Akzentfarbe"
+
+msgid "Menu order"
+msgstr "Menüreihenfolge"
+
+msgid "Use: home,about,projects,contact"
+msgstr "Verwenden Sie: home,about,projects,contact"
+
+msgid "Use a full URL or an internal path such as /about/."
+msgstr ""
+"Verwenden Sie eine vollständige Adresse oder einen internen Pfad wie "
+"/about/."
+
+msgid "Project draft"
+msgstr "Projektentwurf"
+
+msgid "Project drafts"
+msgstr "Projektentwürfe"
+
+msgid "A link button needs a label and URL."
+msgstr "Eine Schaltfläche braucht Beschriftung und Adresse."
+
+msgid "Choose exactly one page or project."
+msgstr "Wählen Sie entweder eine Seite oder ein Projekt."
+
+msgid "This block type needs one media item."
+msgstr "Dieser Blocktyp braucht ein Medium."
+
+msgid "The selected file is too large."
+msgstr "Die ausgewählte Datei ist zu groß."
+
+msgid "This file type is not allowed for the selected media type."
+msgstr "Dieser Dateityp passt nicht zum gewählten Medientyp."
+
+msgid "Only videos can have a poster image."
+msgstr "Nur Videos können ein Vorschaubild haben."
+
+msgid "CONTACT"
+msgstr "KONTAKT"
+
+msgid "Page not found"
+msgstr "Seite nicht gefunden"
+
+msgid "The page you requested does not exist or is not public."
+msgstr "Die angeforderte Seite existiert nicht oder ist nicht öffentlich."
+
+msgid "Return home"
+msgstr "Zur Startseite"
+
+msgid "Something went wrong"
+msgstr "Etwas ist schiefgelaufen"
+
+msgid "Please try again later."
+msgstr "Bitte versuchen Sie es später erneut."
+
+msgid "metres"
+msgstr "Meter"
+
+msgid "Connected"
+msgstr "Verbindung steht"
+
+msgid "Coloured background"
+msgstr "Farbiger Hintergrund"
+
+msgid "Name (French)"
+msgstr "Name (Französisch)"
+
+msgid "Name (English)"
+msgstr "Name (Englisch)"
+
+msgid "Name (Persian)"
+msgstr "Name (Persisch)"
+
+msgid "Name (German)"
+msgstr "Name (Deutsch)"
+
+msgid "Portrait alternative text (French)"
+msgstr "Alternativtext des Porträts (Französisch)"
+
+msgid "Portrait alternative text (English)"
+msgstr "Alternativtext des Porträts (Englisch)"
+
+msgid "Portrait alternative text (Persian)"
+msgstr "Alternativtext des Porträts (Persisch)"
+
+msgid "Portrait alternative text (German)"
+msgstr "Alternativtext des Porträts (Deutsch)"
+
+msgid "Alternative text (English)"
+msgstr "Alternativtext (Englisch)"
+
+msgid "Alternative text (Persian)"
+msgstr "Alternativtext (Persisch)"
+
+msgid "Alternative text (German)"
+msgstr "Alternativtext (Deutsch)"
+
+msgid "Description (English)"
+msgstr "Beschreibung (Englisch)"
+
+msgid "Description (Persian)"
+msgstr "Beschreibung (Persisch)"
+
+msgid "Description (German)"
+msgstr "Beschreibung (Deutsch)"
+
+msgid "Site title (French)"
+msgstr "Titel der Website (Französisch)"
+
+msgid "Site title (English)"
+msgstr "Titel der Website (Englisch)"
+
+msgid "Site title (Persian)"
+msgstr "Titel der Website (Persisch)"
+
+msgid "Site title (German)"
+msgstr "Titel der Website (Deutsch)"
+
+msgid "Footer text (French)"
+msgstr "Text der Fußzeile (Französisch)"
+
+msgid "Footer text (English)"
+msgstr "Text der Fußzeile (Englisch)"
+
+msgid "Footer text (Persian)"
+msgstr "Text der Fußzeile (Persisch)"
+
+msgid "Footer text (German)"
+msgstr "Text der Fußzeile (Deutsch)"
+
+msgid "Text (French)"
+msgstr "Text (Französisch)"
+
+msgid "Text (English)"
+msgstr "Text (Englisch)"
+
+msgid "Text (Persian)"
+msgstr "Text (Persisch)"
+
+msgid "Text (German)"
+msgstr "Text (Deutsch)"
+
+msgid "Button label (French)"
+msgstr "Beschriftung der Schaltfläche (Französisch)"
+
+msgid "Button label (English)"
+msgstr "Beschriftung der Schaltfläche (Englisch)"
+
+msgid "Button label (Persian)"
+msgstr "Beschriftung der Schaltfläche (Persisch)"
+
+msgid "Button label (German)"
+msgstr "Beschriftung der Schaltfläche (Deutsch)"
+
+msgid ""
+"%(name)s’s journey: how an interest in networks began, the skills learned so"
+" far and the plans for studying computing in Geneva."
+msgstr ""
+"Der Weg von %(name)s: wie das Interesse an Netzwerken begann, welche "
+"Fähigkeiten bisher gelernt wurden und die Pläne für ein Informatikstudium in"
+" Genf."
+
+msgid ""
+"Projects by %(name)s, each explained: the problem, how it was built and what"
+" was learned."
+msgstr ""
+"Projekte von %(name)s, jeweils erklärt: das Problem, die Umsetzung und was "
+"dabei gelernt wurde."
+
+msgid "How to contact %(name)s."
+msgstr "So erreichen Sie %(name)s."
+
+msgid "Visitors"
+msgstr "Besucher"
+
+msgid "Visit"
+msgstr "Besuch"
+
+msgid "Visits"
+msgstr "Besuche"
+
+msgid "Day"
+msgstr "Tag"
+
+msgid "Came from"
+msgstr "Herkunft"
+
+msgid "Views"
+msgstr "Aufrufe"
+
+msgid "Visitors in the last 30 days"
+msgstr "Besucher der letzten 30 Tage"
+
+msgid "Most visited pages"
+msgstr "Meistbesuchte Seiten"
+
+msgid "Arrived from"
+msgstr "Gekommen von"
+
+msgid "Direct visits only so far."
+msgstr "Bisher nur direkte Besuche."
+
+msgid ""
+"No visits counted yet. Your own visits while logged in are not counted."
+msgstr ""
+"Noch keine Besuche gezählt. Ihre eigenen Besuche im angemeldeten Zustand "
+"werden nicht gezählt."
+
+msgid "All visits by day"
+msgstr "Alle Besuche nach Tag"
+
+msgid "Anonymous totals: no IP address or cookie is stored."
+msgstr "Anonyme Summen: Es werden keine IP-Adressen oder Cookies gespeichert."

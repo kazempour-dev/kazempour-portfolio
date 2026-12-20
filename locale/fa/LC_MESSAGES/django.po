@@ -1,0 +1,1124 @@
+#
+msgid ""
+msgstr ""
+"Language: fa\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Portfolio"
+msgstr "نمونه‌کار"
+
+msgid "Portfolio administration"
+msgstr "مدیریت نمونه‌کار"
+
+msgid "Site content"
+msgstr "محتوای سایت"
+
+msgid "Personal portfolio"
+msgstr "نمونه‌کار شخصی"
+
+msgid "Skip to content"
+msgstr "رفتن به محتوا"
+
+msgid "My Portfolio"
+msgstr "نمونه‌کار من"
+
+msgid "Main navigation"
+msgstr "پیمایش اصلی"
+
+msgid "Home"
+msgstr "خانه"
+
+msgid "About"
+msgstr "دربارهٔ من"
+
+msgid "Projects"
+msgstr "پروژه‌ها"
+
+msgid "Contact"
+msgstr "تماس"
+
+msgid "Choose language"
+msgstr "انتخاب زبان"
+
+msgid "Personal portfolio · built with Django"
+msgstr "Personal portfolio · built with Django"
+
+msgid "STUDENT PORTFOLIO"
+msgstr "نمونه‌کار دانش‌آموزی"
+
+msgid "Welcome to my portfolio"
+msgstr "به نمونه‌کار من خوش آمدید"
+
+msgid "Add your introduction in Django administration."
+msgstr "معرفی خود را در مدیریت جنگو وارد کنید."
+
+msgid "View projects"
+msgstr "دیدن پروژه‌ها"
+
+msgid "Portrait of %(name)s"
+msgstr "پرترهٔ %(name)s"
+
+msgid "No featured published projects yet."
+msgstr "هنوز پروژهٔ منتخب منتشرشده‌ای نیست."
+
+msgid "SELECTION"
+msgstr "SELECTION"
+
+msgid "Featured projects"
+msgstr "پروژه‌های منتخب"
+
+msgid "Read the case study"
+msgstr "خواندن مطالعهٔ موردی"
+
+msgid "ABOUT"
+msgstr "دربارهٔ من"
+
+msgid "My journey"
+msgstr "مسیر من"
+
+msgid "Biography"
+msgstr "زندگی‌نامه"
+
+msgid "Learning path"
+msgstr "مسیر یادگیری"
+
+msgid "Education"
+msgstr "تحصیلات"
+
+msgid "Skills"
+msgstr "مهارت‌ها"
+
+msgid "Add your skills in administration."
+msgstr "Add your skills in administration."
+
+msgid "No published projects yet."
+msgstr "هنوز پروژهٔ منتشرشده‌ای نیست."
+
+msgid "WORK"
+msgstr "کارها"
+
+msgid ""
+"Every project explains the problem, the construction and the technical "
+"choices."
+msgstr ""
+"Every project explains the problem, the construction and the technical "
+"choices."
+
+msgid "Administrator preview — this project is not necessarily public."
+msgstr "پیش‌نمایش مدیر — این پروژه لزوماً عمومی نیست."
+
+msgid "CASE STUDY"
+msgstr "مطالعهٔ موردی"
+
+msgid "The problem"
+msgstr "مسئله"
+
+msgid "How I built it"
+msgstr "چگونه آن را ساختم"
+
+msgid "Technical decision"
+msgstr "تصمیم فنی"
+
+msgid "Outcome and learning"
+msgstr "نتیجه و یادگیری"
+
+msgid "View code"
+msgstr "دیدن کد"
+
+msgid "View demo"
+msgstr "دیدن دمو"
+
+msgid "Contact me"
+msgstr "تماس با من"
+
+msgid "Use one of the channels below."
+msgstr "از یکی از راه‌های زیر استفاده کنید."
+
+msgid "No public contact method has been added yet."
+msgstr "هنوز راه تماس عمومی وارد نشده است."
+
+msgid "A POST request is required."
+msgstr "درخواست POST لازم است."
+
+msgid "Unsupported language."
+msgstr "زبان پشتیبانی نمی‌شود."
+
+msgid "Identity and image"
+msgstr "هویت و تصویر"
+
+msgid "French content"
+msgstr "محتوای فرانسوی"
+
+msgid "English content"
+msgstr "محتوای انگلیسی"
+
+msgid "Persian content"
+msgstr "محتوای فارسی"
+
+msgid "German content"
+msgstr "محتوای آلمانی"
+
+msgid "Ordering"
+msgstr "ترتیب"
+
+msgid "Shared link"
+msgstr "پیوند مشترک"
+
+msgid "Shared media and links"
+msgstr "رسانه و پیوندهای مشترک"
+
+msgid "Publication"
+msgstr "انتشار"
+
+msgid "Name"
+msgstr "نام"
+
+msgid "Tagline (French)"
+msgstr "معرفی کوتاه (فرانسوی)"
+
+msgid "Tagline (English)"
+msgstr "معرفی کوتاه (انگلیسی)"
+
+msgid "Tagline (Persian)"
+msgstr "معرفی کوتاه (فارسی)"
+
+msgid "Tagline (German)"
+msgstr "معرفی کوتاه (آلمانی)"
+
+msgid "Portrait"
+msgstr "عکس پرتره"
+
+msgid "Biography (French)"
+msgstr "زندگی‌نامه (فرانسوی)"
+
+msgid "Biography (English)"
+msgstr "زندگی‌نامه (انگلیسی)"
+
+msgid "Biography (Persian)"
+msgstr "زندگی‌نامه (فارسی)"
+
+msgid "Biography (German)"
+msgstr "زندگی‌نامه (آلمانی)"
+
+msgid "Learning path (French)"
+msgstr "مسیر یادگیری (فرانسوی)"
+
+msgid "Learning path (English)"
+msgstr "مسیر یادگیری (انگلیسی)"
+
+msgid "Learning path (Persian)"
+msgstr "مسیر یادگیری (فارسی)"
+
+msgid "Learning path (German)"
+msgstr "مسیر یادگیری (آلمانی)"
+
+msgid "Education (French)"
+msgstr "تحصیلات (فرانسوی)"
+
+msgid "Education (English)"
+msgstr "تحصیلات (انگلیسی)"
+
+msgid "Education (Persian)"
+msgstr "تحصیلات (فارسی)"
+
+msgid "Education (German)"
+msgstr "تحصیلات (آلمانی)"
+
+msgid "Profile"
+msgstr "پروفایل"
+
+msgid "Skill (French)"
+msgstr "مهارت (فرانسوی)"
+
+msgid "Skill (English)"
+msgstr "مهارت (انگلیسی)"
+
+msgid "Skill (Persian)"
+msgstr "مهارت (فارسی)"
+
+msgid "Skill (German)"
+msgstr "مهارت (آلمانی)"
+
+msgid "Category (French)"
+msgstr "دسته (فرانسوی)"
+
+msgid "Category (English)"
+msgstr "دسته (انگلیسی)"
+
+msgid "Category (Persian)"
+msgstr "دسته (فارسی)"
+
+msgid "Category (German)"
+msgstr "دسته (آلمانی)"
+
+msgid "Order"
+msgstr "ترتیب"
+
+msgid "Skill"
+msgstr "مهارت"
+
+msgid "Label (French)"
+msgstr "عنوان (فرانسوی)"
+
+msgid "Label (English)"
+msgstr "عنوان (انگلیسی)"
+
+msgid "Label (Persian)"
+msgstr "عنوان (فارسی)"
+
+msgid "Label (German)"
+msgstr "عنوان (آلمانی)"
+
+msgid "Link"
+msgstr "پیوند"
+
+msgid "Contacts"
+msgstr "راه‌های تماس"
+
+msgid "Draft"
+msgstr "پیش‌نویس"
+
+msgid "Published"
+msgstr "منتشرشده"
+
+msgid "Title (French)"
+msgstr "عنوان (فرانسوی)"
+
+msgid "Title (English)"
+msgstr "عنوان (انگلیسی)"
+
+msgid "Title (Persian)"
+msgstr "عنوان (فارسی)"
+
+msgid "Title (German)"
+msgstr "عنوان (آلمانی)"
+
+msgid "Summary (French)"
+msgstr "خلاصه (فرانسوی)"
+
+msgid "Summary (English)"
+msgstr "خلاصه (انگلیسی)"
+
+msgid "Summary (Persian)"
+msgstr "خلاصه (فارسی)"
+
+msgid "Summary (German)"
+msgstr "خلاصه (آلمانی)"
+
+msgid "Problem (French)"
+msgstr "مسئله (فرانسوی)"
+
+msgid "Problem (English)"
+msgstr "مسئله (انگلیسی)"
+
+msgid "Problem (Persian)"
+msgstr "مسئله (فارسی)"
+
+msgid "Problem (German)"
+msgstr "مسئله (آلمانی)"
+
+msgid "Approach (French)"
+msgstr "روش کار (فرانسوی)"
+
+msgid "Approach (English)"
+msgstr "روش کار (انگلیسی)"
+
+msgid "Approach (Persian)"
+msgstr "روش کار (فارسی)"
+
+msgid "Approach (German)"
+msgstr "روش کار (آلمانی)"
+
+msgid "Technical decision (French)"
+msgstr "تصمیم فنی (فرانسوی)"
+
+msgid "Technical decision (English)"
+msgstr "تصمیم فنی (انگلیسی)"
+
+msgid "Technical decision (Persian)"
+msgstr "تصمیم فنی (فارسی)"
+
+msgid "Technical decision (German)"
+msgstr "تصمیم فنی (آلمانی)"
+
+msgid "Outcome and learning (French)"
+msgstr "نتیجه و یادگیری (فرانسوی)"
+
+msgid "Outcome and learning (English)"
+msgstr "نتیجه و یادگیری (انگلیسی)"
+
+msgid "Outcome and learning (Persian)"
+msgstr "نتیجه و یادگیری (فارسی)"
+
+msgid "Outcome and learning (German)"
+msgstr "نتیجه و یادگیری (آلمانی)"
+
+msgid "Image alternative text (French)"
+msgstr "توضیح تصویر (فرانسوی)"
+
+msgid "Image alternative text (English)"
+msgstr "توضیح تصویر (انگلیسی)"
+
+msgid "Image alternative text (Persian)"
+msgstr "توضیح تصویر (فارسی)"
+
+msgid "Image alternative text (German)"
+msgstr "توضیح تصویر (آلمانی)"
+
+msgid "Project"
+msgstr "پروژه"
+
+msgid "Media library"
+msgstr "رسانه‌ها"
+
+msgid "Media"
+msgstr "رسانه"
+
+msgid "Media type"
+msgstr "نوع رسانه"
+
+msgid "File"
+msgstr "فایل"
+
+msgid "Video"
+msgstr "ویدیو"
+
+msgid "Video poster"
+msgstr "تصویر روی ویدیو"
+
+msgid "Alternative text (French)"
+msgstr "توضیح تصویر (فرانسوی)"
+
+msgid "Description (French)"
+msgstr "شرح (فرانسوی)"
+
+msgid "File and validation"
+msgstr "فایل"
+
+msgid ""
+"Images: JPG, JPEG, PNG or WebP up to 8 MB. Videos: MP4 or WebM up to 80 MB."
+msgstr ""
+"عکس: JPG، JPEG، PNG یا WebP تا ۸ مگابایت. ویدیو: MP4 یا WebM تا ۸۰ مگابایت."
+
+msgid "Not used"
+msgstr "استفاده نشده"
+
+msgid "Site settings"
+msgstr "تنظیمات سایت"
+
+msgid "Design"
+msgstr "ظاهر"
+
+msgid "Content blocks"
+msgstr "بخش‌های محتوا"
+
+msgid "Content block"
+msgstr "بخش محتوا"
+
+msgid "Page"
+msgstr "صفحه"
+
+msgid "Block type"
+msgstr "نوع بخش"
+
+msgid "Text"
+msgstr "متن"
+
+msgid "Gallery"
+msgstr "گالری"
+
+msgid "Link button"
+msgstr "دکمهٔ لینک"
+
+msgid "Visible"
+msgstr "قابل دیدن"
+
+msgid "Placement"
+msgstr "جایگاه"
+
+msgid "Text content"
+msgstr "متن"
+
+msgid "Media content"
+msgstr "عکس و ویدیو"
+
+msgid "Button content"
+msgstr "لینک دکمه"
+
+msgid "Button URL"
+msgstr "نشانی دکمه"
+
+msgid "Translation completion"
+msgstr "ترجمه‌های کامل"
+
+msgid "Version"
+msgstr "نسخه"
+
+msgid "Draft changes saved"
+msgstr "پیش‌نویس ذخیره شده"
+
+msgid "Current"
+msgstr "به‌روز"
+
+msgid "Publish saved draft changes"
+msgstr "انتشار پیش‌نویس‌های ذخیره‌شده"
+
+msgid "Selected draft changes were published."
+msgstr "پیش‌نویس‌های انتخاب‌شده منتشر شدند."
+
+msgid ""
+"Changes were saved as a private draft. Select the project and use Publish "
+"saved draft changes to publish."
+msgstr ""
+"Changes were saved as a private draft. Select the project and use Publish "
+"saved draft changes to publish."
+
+msgid "Your browser does not support video playback."
+msgstr "مرورگر شما این ویدیو را پخش نمی‌کند."
+
+msgid "Add project"
+msgstr "افزودن پروژه"
+
+msgid "What do you want to change?"
+msgstr "می‌خواهید چه چیزی را تغییر دهید؟"
+
+msgid ""
+"Choose a task to open the right form. The guide explains where each change "
+"appears on the public site."
+msgstr ""
+"یک کار را انتخاب کنید تا فرم درست باز شود. راهنما نشان می‌دهد هر تغییر کجا "
+"در سایت عمومی دیده می‌شود."
+
+msgid "Edit my introduction"
+msgstr "ویرایش معرفی من"
+
+msgid "Name, short introduction, portrait and biography"
+msgstr "نام، معرفی کوتاه، عکس پرتره و زندگی‌نامه"
+
+msgid "Create the first profile for the home and about pages"
+msgstr "ساخت نخستین پروفایل برای خانه و دربارهٔ من"
+
+msgid "Add a project"
+msgstr "افزودن پروژه"
+
+msgid "Start privately, preview it, then publish it"
+msgstr "خصوصی شروع کنید، پیش‌نمایش بگیرید و سپس منتشر کنید"
+
+msgid "Change a photo or video"
+msgstr "تغییر عکس یا ویدیو"
+
+msgid "Upload it to the media library before adding it to a content block"
+msgstr "پیش از افزودن به بخش محتوا، آن را در کتابخانهٔ رسانه بارگذاری کنید"
+
+msgid "Edit a translation"
+msgstr "ویرایش ترجمه"
+
+msgid ""
+"Open a project and use the language section for the text you want to edit"
+msgstr "یک پروژه را باز کنید و بخش زبان متن موردنظر را ویرایش کنید"
+
+msgid "Continue the latest draft"
+msgstr "ادامهٔ آخرین پیش‌نویس"
+
+msgid "Re-open the most recently saved private project changes"
+msgstr "آخرین تغییرات خصوصیِ ذخیره‌شدهٔ پروژه را دوباره باز کنید"
+
+msgid "Open the site management guide"
+msgstr "باز کردن راهنمای مدیریت سایت"
+
+msgid "Editing guidance"
+msgstr "راهنمای ویرایش"
+
+msgid "Read the related guide"
+msgstr "خواندن راهنمای مرتبط"
+
+msgid "Site management guide"
+msgstr "راهنمای مدیریت سایت"
+
+msgid ""
+"This guide uses the names and buttons that are currently available in your "
+"administration."
+msgstr "این راهنما از همان نام‌ها و دکمه‌های پنل شما استفاده می‌کند."
+
+msgid "Change my introduction or portrait"
+msgstr "تغییر معرفی یا پرترهٔ من"
+
+msgid ""
+"Start with Profile. Enter the name, portrait and the text in the correct "
+"language section, then choose Save. Profile changes are immediately public "
+"wherever the introduction is shown."
+msgstr ""
+"پروفایل را باز کنید. نام، عکس و متن را در زبانهٔ زبان درست بنویسید و ذخیره "
+"کنید. تغییرات بلافاصله عمومی می‌شوند."
+
+msgid "Open Profile"
+msgstr "باز کردن پروفایل"
+
+msgid "Create, preview and publish a project"
+msgstr "ساخت، پیش‌نمایش و انتشار پروژه"
+
+msgid ""
+"Start with Add project. Write at least the French title and summary, keep "
+"Status as Draft, and choose Save and continue editing. Use View on site to "
+"preview it as an administrator. When ready, open the project list, select "
+"the project and choose Publish saved draft changes."
+msgstr ""
+"از «افزودن پروژه» شروع کنید. دست‌کم عنوان و خلاصهٔ فرانسوی را بنویسید، وضعیت"
+" را «پیش‌نویس» بگذارید و «ذخیره و ادامهٔ ویرایش» را بزنید. برای دیدن آن "
+"به‌عنوان مدیر از «مشاهده در سایت» استفاده کنید. وقتی آماده بود، فهرست "
+"پروژه‌ها را باز کنید، پروژه را انتخاب کنید و «انتشار تغییرات پیش‌نویس "
+"ذخیره‌شده» را بزنید."
+
+msgid "Add a photo or video and choose its order"
+msgstr "افزودن عکس یا ویدیو و تعیین ترتیب"
+
+msgid ""
+"Start with Media library, choose Image or Video, upload the file and add "
+"alternative text or a caption. Images accept JPG, JPEG, PNG or WebP up to 8 "
+"MB. Videos accept MP4 or WebM up to 80 MB. Then create or edit a Content "
+"block, select the media, set its order, make it visible and publish the "
+"block. Use the up and down buttons in Content blocks to change the order."
+msgstr ""
+"در رسانه‌ها نوع عکس یا ویدیو را انتخاب کنید، فایل را بارگذاری کنید و توضیح "
+"بنویسید. بعد یک بخش محتوا بسازید، رسانه را انتخاب و بخش را منتشر کنید. "
+"دکمه‌های بالا و پایین ترتیب را عوض می‌کنند."
+
+msgid "Open Media library"
+msgstr "باز کردن کتابخانهٔ رسانه"
+
+msgid "Edit one translation"
+msgstr "ویرایش یک ترجمه"
+
+msgid ""
+"The administration language controls buttons and help only. On a project "
+"form, edit French content, English content, Persian content or German "
+"content independently. Leave a translation blank only when you want the "
+"public site to fall back to the French text."
+msgstr ""
+"زبان پنل فقط دکمه‌ها و راهنما را عوض می‌کند. در فرم‌ها هر زبان زبانهٔ خودش "
+"را دارد. اگر ترجمه‌ای خالی باشد، سایت متن فرانسوی را نشان می‌دهد."
+
+msgid "Open Projects"
+msgstr "باز کردن پروژه‌ها"
+
+msgid "I cannot see my change on the site"
+msgstr "تغییرم را در سایت نمی‌بینم"
+
+msgid ""
+"Check the public page language first. For a project, check Status, use the "
+"administrator preview for a saved draft, and publish the saved draft changes"
+" when ready. For a content block, check its page or project, Visible, "
+"Published and order. A media file appears only after a published visible "
+"content block uses it."
+msgstr ""
+"اول زبان صفحه را بررسی کنید. پروژه‌ای که پیش‌نویس ذخیره شده باید منتشر شود. "
+"بخش محتوا باید قابل دیدن و منتشرشده باشد. رسانه فقط داخل یک بخش منتشرشده "
+"دیده می‌شود."
+
+msgid "Where this appears"
+msgstr "این محتوا کجا دیده می‌شود؟"
+
+msgid ""
+"Use the management guide to check the public location and the next step."
+msgstr "برای دیدن محل نمایش عمومی و گام بعدی، راهنمای مدیریت را بخوانید."
+
+msgid ""
+"This content appears on the home and about pages. Saving a profile changes "
+"the published site immediately."
+msgstr ""
+"این محتوا در صفحهٔ اصلی و «دربارهٔ من» دیده می‌شود. با ذخیره، سایت عمومی "
+"بلافاصله تغییر می‌کند."
+
+msgid ""
+"A new project stays private while its status is Draft. Changes to a "
+"published project are saved as a private draft until you publish them from "
+"the project list."
+msgstr ""
+"پروژهٔ تازه تا وقتی وضعیت آن «پیش‌نویس» است خصوصی می‌ماند. تغییرات پروژهٔ "
+"منتشرشده به‌صورت پیش‌نویس خصوصی ذخیره می‌شوند تا آن‌ها را از فهرست پروژه‌ها "
+"منتشر کنید."
+
+msgid ""
+"This file is kept in the media library. It appears publicly only after a "
+"visible, published content block uses it. Images: JPG, JPEG, PNG or WebP up "
+"to 8 MB; videos: MP4 or WebM up to 80 MB."
+msgstr ""
+"این فایل در رسانه‌ها می‌ماند و فقط وقتی عمومی می‌شود که یک بخش منتشرشده و "
+"قابل دیدن از آن استفاده کند."
+
+msgid ""
+"This block appears on the selected page or project only when Visible and "
+"Published are selected. Use Order or the arrow buttons to choose its place."
+msgstr ""
+"این بخش فقط وقتی دیده می‌شود که «قابل دیدن» و «منتشرشده» روشن باشند. با "
+"دکمه‌های بالا و پایین جایش را عوض کنید."
+
+msgid "Draft saved. It is not public yet."
+msgstr "پیش‌نویس ذخیره شد و هنوز عمومی نیست."
+
+msgid "Preview draft"
+msgstr "پیش‌نمایش پیش‌نویس"
+
+msgid ""
+"Start with Add project. Write at least the French title and summary, keep "
+"Status as Draft, and choose Save and continue editing. Use View on site to "
+"preview it as an administrator. When ready, change Status to Published and "
+"save. Publish saved draft changes is only for new edits to an already "
+"published project."
+msgstr ""
+"از «افزودن پروژه» شروع کنید. دست‌کم عنوان و خلاصهٔ فرانسوی را بنویسید، وضعیت"
+" را «پیش‌نویس» بگذارید و «ذخیره و ادامهٔ ویرایش» را بزنید. برای دیدن آن "
+"به‌عنوان مدیر از «مشاهده در سایت» استفاده کنید. وقتی آماده بود، وضعیت را "
+"«منتشرشده» کنید و ذخیره را بزنید. «انتشار تغییرات پیش‌نویس ذخیره‌شده» فقط "
+"برای ویرایش‌های تازهٔ یک پروژهٔ از قبل منتشرشده است."
+
+msgid ""
+"A short public introduction, for example: a school project that solves a "
+"specific problem."
+msgstr ""
+"یک معرفی عمومی کوتاه؛ برای نمونه: پروژهٔ مدرسه که مسئله‌ای مشخص را حل "
+"می‌کند."
+
+msgid ""
+"Separate technologies with commas, for example: Django, PostgreSQL, Caddy."
+msgstr ""
+"تکنولوژی‌ها را با ویرگول انگلیسی جدا کنید؛ برای نمونه: Django, PostgreSQL, "
+"Caddy"
+
+msgid ""
+"Draft is private. Published makes a new project public; edits to an existing"
+" published project remain private until you publish the saved draft changes."
+msgstr ""
+"پیش‌نویس خصوصی است. «منتشرشده» پروژهٔ تازه را عمومی می‌کند؛ ویرایش‌های "
+"پروژهٔ منتشرشده تا انتشار تغییرات پیش‌نویس ذخیره‌شده خصوصی می‌مانند."
+
+msgid ""
+"Image: JPG, JPEG, PNG or WebP up to 8 MB. Video: MP4 or WebM up to 80 MB."
+msgstr ""
+"عکس: JPG، JPEG، PNG یا WebP تا ۸ مگابایت. ویدیو: MP4 یا WebM تا ۸۰ مگابایت."
+
+msgid ""
+"Describe what is visible, for example: Screenshot of the project home page."
+msgstr "آنچه دیده می‌شود را توضیح دهید؛ برای نمونه: تصویر صفحهٔ اصلی پروژه."
+
+msgid ""
+"Lower numbers appear first. You can also use the arrow buttons after saving."
+msgstr ""
+"عددهای کوچک‌تر زودتر نمایش داده می‌شوند. پس از ذخیره نیز می‌توانید از "
+"دکمه‌های پیکان استفاده کنید."
+
+msgid "Only published, visible blocks can appear on the public site."
+msgstr "فقط بخش‌های منتشرشده و قابل دیدن در سایت نمایش داده می‌شوند."
+
+msgid "Files and appearance"
+msgstr "فایل‌ها و ظاهر"
+
+msgid "Email"
+msgstr "ایمیل"
+
+msgid "Phone"
+msgstr "تلفن"
+
+msgid "Website"
+msgstr "وب‌سایت"
+
+msgid "Contact type"
+msgstr "نوع تماس"
+
+msgid "Show on the contact page"
+msgstr "نمایش در صفحهٔ تماس"
+
+msgid "Address"
+msgstr "نشانی"
+
+msgid ""
+"Type an email address, a phone number, a link, or only your username for "
+"GitHub, LinkedIn, Instagram and Telegram."
+msgstr ""
+"ایمیل، شماره تلفن یا لینک را بنویسید. برای GitHub، LinkedIn، Instagram و "
+"Telegram فقط نام کاربری هم کافی است."
+
+msgid "Enter a valid email address, for example: name@example.com."
+msgstr "یک ایمیل درست بنویسید؛ برای نمونه: name@example.com"
+
+msgid "Enter a valid phone number, for example: +41 22 000 00 00."
+msgstr "یک شمارهٔ درست بنویسید؛ برای نمونه: ‎+41 22 000 00 00"
+
+msgid "Enter a valid link, for example: https://example.com."
+msgstr "یک لینک درست بنویسید؛ برای نمونه: https://example.com"
+
+msgid "Technologies"
+msgstr "تکنولوژی‌ها"
+
+msgid "Code link"
+msgstr "لینک کد"
+
+msgid "Demo link"
+msgstr "لینک دمو"
+
+msgid "Status"
+msgstr "وضعیت"
+
+msgid "Show on the home page"
+msgstr "نمایش در صفحهٔ اصلی"
+
+msgid "Published on"
+msgstr "تاریخ انتشار"
+
+msgid "Custom label (optional)"
+msgstr "عنوان دلخواه (اختیاری)"
+
+msgid "Leave these empty to show the contact type, such as Email or GitHub."
+msgstr "اگر خالی بماند، نوع تماس مثل ایمیل یا GitHub نمایش داده می‌شود."
+
+msgid ""
+"This appears on the public contact page as soon as you save it. Turn off "
+"Show on the contact page to hide it without deleting it."
+msgstr ""
+"این راه تماس بلافاصله بعد از ذخیره در صفحهٔ تماس دیده می‌شود. برای پنهان "
+"کردن بدون حذف، نمایش آن را خاموش کنید."
+
+msgid "Technical details"
+msgstr "جزئیات فنی"
+
+msgid "Content"
+msgstr "محتوا"
+
+msgid ""
+"Leave an empty line between paragraphs. Start a line with ## to make it a "
+"heading."
+msgstr "بین پاراگراف‌ها یک خط خالی بگذارید. برای تیتر، خط را با ## شروع کنید."
+
+msgid ""
+"Lower numbers appear first. Keep 0 for a new block to place it at the end."
+msgstr ""
+"عدد کوچک‌تر زودتر نمایش داده می‌شود. برای بخش تازه ۰ را نگه دارید تا آخر "
+"صفحه قرار بگیرد."
+
+msgid ""
+"Only the French title and summary are required. Save as a private draft "
+"whenever you like; visitors see nothing new until you choose Publish."
+msgstr ""
+"فقط عنوان و خلاصهٔ فرانسوی لازم است. هر وقت خواستید پیش‌نویس خصوصی ذخیره "
+"کنید؛ تا «انتشار» را نزنید، بازدیدکننده‌ها تغییری نمی‌بینند."
+
+msgid "The project is now public."
+msgstr "پروژه حالا عمومی است."
+
+msgid "View it on the site"
+msgstr "دیدن در سایت"
+
+msgid "The project is no longer public."
+msgstr "پروژه دیگر عمومی نیست."
+
+msgid "Back to editing"
+msgstr "بازگشت به ویرایش"
+
+msgid "Public on the site"
+msgstr "در سایت عمومی است"
+
+msgid "Private draft"
+msgstr "پیش‌نویس خصوصی"
+
+msgid "Changes not published"
+msgstr "تغییرات منتشر نشده"
+
+msgid "Save as a private draft"
+msgstr "ذخیرهٔ پیش‌نویس خصوصی"
+
+msgid "Save and preview"
+msgstr "ذخیره و پیش‌نمایش"
+
+msgid "Publish"
+msgstr "انتشار"
+
+msgid "Publish changes"
+msgstr "انتشار تغییرات"
+
+msgid "Take offline"
+msgstr "برداشتن از سایت"
+
+msgid "What do you want to do?"
+msgstr "می‌خواهید چه کاری انجام دهید؟"
+
+msgid "Write it privately, preview it, then publish it"
+msgstr "خصوصی بنویسید، پیش‌نمایش ببینید و منتشر کنید"
+
+msgid "Add an email or link"
+msgstr "افزودن ایمیل یا لینک"
+
+msgid "It appears on the contact page"
+msgstr "در صفحهٔ تماس دیده می‌شود"
+
+msgid "Name, portrait and the text of the home page"
+msgstr "نام، عکس و متن صفحهٔ اصلی"
+
+msgid "Upload a photo or video"
+msgstr "بارگذاری عکس یا ویدیو"
+
+msgid "Then use it in a content block"
+msgstr "بعد در یک بخش محتوا از آن استفاده کنید"
+
+msgid "Edit my skills"
+msgstr "ویرایش مهارت‌ها"
+
+msgid "They appear on the about page"
+msgstr "در صفحهٔ دربارهٔ من دیده می‌شوند"
+
+msgid "See all projects"
+msgstr "دیدن همهٔ پروژه‌ها"
+
+msgid "Edit, translate or take a project offline"
+msgstr "ویرایش، ترجمه یا برداشتن پروژه از سایت"
+
+msgid "Still to finish"
+msgstr "کارهای باقی‌مانده"
+
+msgid "Visitors cannot contact you yet. Add an email or link."
+msgstr "هنوز راه تماسی ندارید. یک ایمیل یا لینک اضافه کنید."
+
+msgid "Your skills list is empty. Add the first one."
+msgstr "فهرست مهارت‌ها خالی است. اولین مهارت را اضافه کنید."
+
+msgid ""
+"Choose Add a project and write at least the French title and summary. Save "
+"and preview shows it only to you. Publish makes it public. Later edits saved"
+" as a private draft stay private until you choose Publish changes. Take "
+"offline hides the project again."
+msgstr ""
+"«افزودن پروژه» را بزنید و دست‌کم عنوان و خلاصهٔ فرانسوی را بنویسید. «ذخیره و"
+" پیش‌نمایش» آن را فقط به شما نشان می‌دهد و «انتشار» عمومی‌اش می‌کند. "
+"ویرایش‌های بعدی که پیش‌نویس ذخیره شوند خصوصی می‌مانند تا «انتشار تغییرات» را"
+" بزنید. «برداشتن از سایت» پروژه را دوباره پنهان می‌کند."
+
+msgid ""
+"Choose the contact type, type your address or username, and save. It appears"
+" on the contact page immediately. Turn off Show on the contact page to hide "
+"it."
+msgstr ""
+"نوع تماس را انتخاب کنید، نشانی یا نام کاربری را بنویسید و ذخیره کنید. "
+"بلافاصله در صفحهٔ تماس دیده می‌شود. برای پنهان کردن، نمایش آن را خاموش کنید."
+
+msgid "Image"
+msgstr "تصویر"
+
+msgid "Run"
+msgstr "اجرا"
+
+msgid "Language"
+msgstr "زبان"
+
+msgid "Change"
+msgstr "تغییر"
+
+msgid "Accent colour"
+msgstr "رنگ اصلی"
+
+msgid "Menu order"
+msgstr "ترتیب منو"
+
+msgid "Use: home,about,projects,contact"
+msgstr "این کلمه‌ها را با ترتیب دلخواه بنویسید: home,about,projects,contact"
+
+msgid "Use a full URL or an internal path such as /about/."
+msgstr "یک لینک کامل یا مسیر داخلی مثل /about/ بنویسید."
+
+msgid "Project draft"
+msgstr "پیش‌نویس پروژه"
+
+msgid "Project drafts"
+msgstr "پیش‌نویس‌های پروژه"
+
+msgid "A link button needs a label and URL."
+msgstr "دکمه به نوشته و نشانی نیاز دارد."
+
+msgid "Choose exactly one page or project."
+msgstr "فقط یکی را انتخاب کنید: صفحه یا پروژه."
+
+msgid "This block type needs one media item."
+msgstr "این نوع بخش به یک رسانه نیاز دارد."
+
+msgid "The selected file is too large."
+msgstr "فایل انتخاب‌شده بیش از حد بزرگ است."
+
+msgid "This file type is not allowed for the selected media type."
+msgstr "این فایل با نوع رسانهٔ انتخاب‌شده جور نیست."
+
+msgid "Only videos can have a poster image."
+msgstr "فقط ویدیو می‌تواند تصویر رویی داشته باشد."
+
+msgid "CONTACT"
+msgstr "تماس"
+
+msgid "Page not found"
+msgstr "صفحه پیدا نشد"
+
+msgid "The page you requested does not exist or is not public."
+msgstr "این صفحه وجود ندارد یا عمومی نیست."
+
+msgid "Return home"
+msgstr "بازگشت به خانه"
+
+msgid "Something went wrong"
+msgstr "مشکلی پیش آمد"
+
+msgid "Please try again later."
+msgstr "لطفاً بعداً دوباره امتحان کنید."
+
+msgid "metres"
+msgstr "متر"
+
+msgid "Connected"
+msgstr "اتصال برقرار شد"
+
+msgid "Coloured background"
+msgstr "زمینهٔ رنگی"
+
+msgid "Name (French)"
+msgstr "نام (فرانسوی)"
+
+msgid "Name (English)"
+msgstr "نام (انگلیسی)"
+
+msgid "Name (Persian)"
+msgstr "نام (فارسی)"
+
+msgid "Name (German)"
+msgstr "نام (آلمانی)"
+
+msgid "Portrait alternative text (French)"
+msgstr "توضیح عکس پرتره (فرانسوی)"
+
+msgid "Portrait alternative text (English)"
+msgstr "توضیح عکس پرتره (انگلیسی)"
+
+msgid "Portrait alternative text (Persian)"
+msgstr "توضیح عکس پرتره (فارسی)"
+
+msgid "Portrait alternative text (German)"
+msgstr "توضیح عکس پرتره (آلمانی)"
+
+msgid "Alternative text (English)"
+msgstr "توضیح تصویر (انگلیسی)"
+
+msgid "Alternative text (Persian)"
+msgstr "توضیح تصویر (فارسی)"
+
+msgid "Alternative text (German)"
+msgstr "توضیح تصویر (آلمانی)"
+
+msgid "Description (English)"
+msgstr "شرح (انگلیسی)"
+
+msgid "Description (Persian)"
+msgstr "شرح (فارسی)"
+
+msgid "Description (German)"
+msgstr "شرح (آلمانی)"
+
+msgid "Site title (French)"
+msgstr "عنوان سایت (فرانسوی)"
+
+msgid "Site title (English)"
+msgstr "عنوان سایت (انگلیسی)"
+
+msgid "Site title (Persian)"
+msgstr "عنوان سایت (فارسی)"
+
+msgid "Site title (German)"
+msgstr "عنوان سایت (آلمانی)"
+
+msgid "Footer text (French)"
+msgstr "متن پایین صفحه (فرانسوی)"
+
+msgid "Footer text (English)"
+msgstr "متن پایین صفحه (انگلیسی)"
+
+msgid "Footer text (Persian)"
+msgstr "متن پایین صفحه (فارسی)"
+
+msgid "Footer text (German)"
+msgstr "متن پایین صفحه (آلمانی)"
+
+msgid "Text (French)"
+msgstr "متن (فرانسوی)"
+
+msgid "Text (English)"
+msgstr "متن (انگلیسی)"
+
+msgid "Text (Persian)"
+msgstr "متن (فارسی)"
+
+msgid "Text (German)"
+msgstr "متن (آلمانی)"
+
+msgid "Button label (French)"
+msgstr "نوشتهٔ دکمه (فرانسوی)"
+
+msgid "Button label (English)"
+msgstr "نوشتهٔ دکمه (انگلیسی)"
+
+msgid "Button label (Persian)"
+msgstr "نوشتهٔ دکمه (فارسی)"
+
+msgid "Button label (German)"
+msgstr "نوشتهٔ دکمه (آلمانی)"
+
+msgid ""
+"%(name)s’s journey: how an interest in networks began, the skills learned so"
+" far and the plans for studying computing in Geneva."
+msgstr ""
+"مسیر %(name)s: علاقه به شبکه از کجا شروع شد، مهارت‌هایی که تا امروز یاد "
+"گرفته و برنامهٔ تحصیل انفورماتیک در ژنو."
+
+msgid ""
+"Projects by %(name)s, each explained: the problem, how it was built and what"
+" was learned."
+msgstr ""
+"پروژه‌های %(name)s، هرکدام با توضیح: مسئله، روش ساخت و چیزهایی که یاد گرفته "
+"شد."
+
+msgid "How to contact %(name)s."
+msgstr "راه‌های تماس با %(name)s."
+
+msgid "Visitors"
+msgstr "بازدیدکنندگان"
+
+msgid "Visit"
+msgstr "بازدید"
+
+msgid "Visits"
+msgstr "بازدیدها"
+
+msgid "Day"
+msgstr "روز"
+
+msgid "Came from"
+msgstr "آمده از"
+
+msgid "Views"
+msgstr "تعداد بازدید"
+
+msgid "Visitors in the last 30 days"
+msgstr "بازدیدها در ۳۰ روز گذشته"
+
+msgid "Most visited pages"
+msgstr "پربازدیدترین صفحه‌ها"
+
+msgid "Arrived from"
+msgstr "آمده از"
+
+msgid "Direct visits only so far."
+msgstr "تا اینجا فقط بازدید مستقیم."
+
+msgid ""
+"No visits counted yet. Your own visits while logged in are not counted."
+msgstr ""
+"هنوز بازدیدی شمرده نشده است. بازدیدهای خود شما وقتی وارد پنل هستید شمرده "
+"نمی‌شوند."
+
+msgid "All visits by day"
+msgstr "همهٔ بازدیدها به تفکیک روز"
+
+msgid "Anonymous totals: no IP address or cookie is stored."
+msgstr "فقط مجموع‌های ناشناس: هیچ آدرس IP یا کوکی ذخیره نمی‌شود."
