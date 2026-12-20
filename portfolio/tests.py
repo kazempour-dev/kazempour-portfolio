@@ -512,6 +512,10 @@ class SearchAndSharingTests(TestCase):
         self.assertEqual(manifest["Content-Type"], "application/manifest+json")
         self.assertEqual(manifest.json()["name"], "Ada Example")
 
+    def test_capitalised_names_read_normally_in_titles(self):
+        Profile.objects.update(full_name="ADA EXAMPLE")
+        self.assertContains(self.client.get("/en/contact/"), "<title>Contact · Ada Example</title>")
+
     def test_content_security_policy_is_sent(self):
         policy = self.client.get("/")["Content-Security-Policy"]
         self.assertIn("script-src 'self'", policy)

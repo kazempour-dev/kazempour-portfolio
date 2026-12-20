@@ -6,7 +6,7 @@ from django.urls import reverse
 from django.utils.http import url_has_allowed_host_and_scheme
 from django.utils.translation import gettext as _
 from .models import ContactLink, ContentBlock, MediaAsset, Profile, Project, SiteSettings, Skill
-from .seo import page_meta, person_schema
+from .seo import page_meta, person_schema, proper
 
 
 def site_name():
@@ -16,7 +16,7 @@ def site_name():
 
 def titled(page, owner=None):
     """'About · Hossein Kazempour': the page first, then who the site belongs to."""
-    name = owner.display_full_name["text"] if owner and owner.full_name else site_name()
+    name = proper(owner.display_full_name["text"]) if owner and owner.full_name else site_name()
     return f"{page} · {name}" if page else name
 
 
@@ -53,7 +53,7 @@ def home(request):
     blocks = ContentBlock.objects.filter(page=ContentBlock.Page.HOME, is_visible=True, is_published=True)
     buttons = blocks.filter(block_type=ContentBlock.BlockType.BUTTON)
     owner = profile()
-    title = f"{owner.display_full_name['text']} · {site_name()}" if owner and owner.full_name else site_name()
+    title = f"{proper(owner.display_full_name['text'])} · {site_name()}" if owner and owner.full_name else site_name()
     skills = Skill.objects.all()
     return render(request, 'portfolio/home_v5.html', {'profile': owner, 'projects': featured_projects,
         'meta': page_meta(title, owner.display_tagline["text"] if owner else ""),
@@ -65,7 +65,7 @@ def home(request):
 
 def about(request):
     owner = profile()
-    name = owner.display_full_name["text"] if owner and owner.full_name else site_name()
+    name = proper(owner.display_full_name["text"]) if owner and owner.full_name else site_name()
     return render(request, 'portfolio/about_v4.html', {'profile': owner,
         'meta': page_meta(titled(_("About"), owner), _("%(name)s’s journey: how an interest in networks began, the skills learned so far and the plans for studying computing in Geneva.") % {"name": name}),
         'skill_groups': skill_groups(), 'story_blocks': about_blocks(), 'featured_projects': featured()})
@@ -81,7 +81,7 @@ def profile_portrait(request):
 def project_list(request):
     projects = Project.objects.filter(status=Project.Status.PUBLISHED)
     owner = profile()
-    name = owner.display_full_name["text"] if owner and owner.full_name else site_name()
+    name = proper(owner.display_full_name["text"]) if owner and owner.full_name else site_name()
     return render(request, 'portfolio/project_list.html', {'projects': projects,
         'meta': page_meta(titled(_("Projects"), owner), _("Projects by %(name)s, each explained: the problem, how it was built and what was learned.") % {"name": name})})
 
@@ -114,7 +114,7 @@ def project_image(request, public_id):
 
 def contact(request):
     owner = profile()
-    name = owner.display_full_name["text"] if owner and owner.full_name else site_name()
+    name = proper(owner.display_full_name["text"]) if owner and owner.full_name else site_name()
     return render(request, 'portfolio/contact.html', {'contacts': ContactLink.objects.filter(is_visible=True),
         'meta': page_meta(titled(_("Contact"), owner), _("How to contact %(name)s.") % {"name": name})})
 

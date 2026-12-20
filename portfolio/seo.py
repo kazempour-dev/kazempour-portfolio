@@ -22,9 +22,14 @@ OG_LOCALES = {"fr": "fr_CH", "en": "en_GB", "fa": "fa_IR", "de": "de_CH"}
 PAGES = ("home", "about", "project_list", "contact")
 
 
+def proper(name):
+    """'HOSSEIN KAZEMPOUR' -> 'Hossein Kazempour' for titles; names typed normally are left alone."""
+    return name.title() if name.isupper() else name
+
+
 def owner_name():
     profile = Profile.objects.first()
-    return profile.display_full_name["text"] if profile and profile.full_name else ""
+    return proper(profile.display_full_name["text"]) if profile and profile.full_name else ""
 
 
 def describe(text, limit=158):
@@ -93,7 +98,7 @@ def person_schema(request, profile, contacts, skills):
     """schema.org data that lets search engines connect the site to its owner."""
     if not profile or not profile.full_name:
         return ""
-    data = {"@context": "https://schema.org", "@type": "Person", "name": profile.full_name,
+    data = {"@context": "https://schema.org", "@type": "Person", "name": proper(profile.full_name),
             "url": request.build_absolute_uri("/"),
             "address": {"@type": "PostalAddress", "addressLocality": "Genève", "addressCountry": "CH"},
             "knowsAbout": [skill.name for skill in skills],
