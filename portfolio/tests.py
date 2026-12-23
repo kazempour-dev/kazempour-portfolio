@@ -118,6 +118,14 @@ class ContentManagementTests(TestCase):
         self.assertLess(response.content.find(b"First"), response.content.find(b"Second"))
         self.assertNotContains(response, "Hidden")
 
+    def test_case_study_tells_the_story_before_its_pictures(self):
+        self.project.problem, self.project.demo_url = "The story", "https://example.com/"
+        self.project.save()
+        ContentBlock.objects.create(project=self.project, block_type="text", text="Picture block", is_published=True)
+        page = self.client.get(self.project.get_absolute_url()).content
+        self.assertLess(page.find(b"The story"), page.find(b"https://example.com/"))
+        self.assertLess(page.find(b"https://example.com/"), page.find(b"Picture block"))
+
     def test_invalid_media_file_is_rejected(self):
         asset = MediaAsset(media_type=MediaAsset.MediaType.IMAGE, file=SimpleUploadedFile("unsafe.exe", b"not an image"))
         with self.assertRaises(ValidationError):
