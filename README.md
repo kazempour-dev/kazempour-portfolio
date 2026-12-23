@@ -74,7 +74,12 @@ Production settings are listed in [.env.example](.env.example). The owner's
 guide, covering content, translations, deployment and backups, is in
 [docs/GUIDE.md](docs/GUIDE.md) (French and Persian).
 
-## About the content
+## License
 
-The texts and the photo on the live site are mine. The database and uploaded
-media are not part of this repository.
+The code is released under the [MIT License](LICENSE).
+
+The license does not cover my personal material: my name and logo
+(`kazempour-logo.png` and the icons made from it), the photo and texts on the
+live site, and `static/img/og-card.jpg`. The fonts in `static/fonts/` keep their
+own licenses (SIL Open Font License). The database and uploaded media are not
+part of this repository.
