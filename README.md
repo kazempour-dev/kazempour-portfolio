@@ -1,5 +1,7 @@
 # Portfolio Django — présentation à Genève
 
+**En ligne :** <https://kazempour.dev>
+
 Ce dépôt contient un portfolio personnel en français, conçu pour une démonstration à l’École d’informatique de Genève. Les données affichées sont volontairement vides : renseignez uniquement vos propres informations dans l’administration.
 
 ## Démarrage local (Windows / PowerShell)
