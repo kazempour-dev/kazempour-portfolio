@@ -1,3 +1,5 @@
+import json
+import re
 import base64
 import os
 import subprocess
@@ -123,6 +125,7 @@ class ContentManagementTests(TestCase):
         self.project.save()
         ContentBlock.objects.create(project=self.project, block_type="text", text="Picture block", is_published=True)
         page = self.client.get(self.project.get_absolute_url()).content
+        page = page[page.find(b"<body"):]  # the head also names the demo, for search engines
         self.assertLess(page.find(b"The story"), page.find(b"https://example.com/"))
         self.assertLess(page.find(b"https://example.com/"), page.find(b"Picture block"))
 
@@ -495,6 +498,33 @@ class SearchAndSharingTests(TestCase):
         self.assertIn('"name": "Ada Example"', block)
         self.assertNotIn("</", block[len('<script type="application/ld+json">'):])
         self.assertIn('content="Une présentation courte"', html)
+
+    def structured(self, html):
+        blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
+        return [json.loads(block) for block in blocks]
+
+    def test_home_names_the_owner_and_what_they_do(self):
+        html = self.client.get("/en/").content.decode()
+        self.assertIn("<title>Ada Example · Python &amp; Django in Geneva</title>", html)
+        site = [data for data in self.structured(html) if data.get("@type") == "WebSite"][0]
+        self.assertEqual((site["name"], site["url"]), ("Ada Example", "http://testserver/"))
+
+    def test_case_study_is_a_creative_work_with_breadcrumbs(self):
+        self.project.technologies = "Python, Django"
+        self.project.demo_url = "https://demo.example/"
+        self.project.title_en = "Public </script> project"
+        self.project.save()
+        address = "/en" + self.project.get_absolute_url()
+        html = self.client.get(address).content.decode()
+        work, crumbs = self.structured(html)[0]["@graph"]
+        self.assertEqual((work["@type"], work["name"], work["author"]["name"]), ("CreativeWork", "Public </script> project", "Ada Example"))
+        self.assertEqual((work["keywords"], work["sameAs"], work["inLanguage"]), (["Python", "Django"], ["https://demo.example/"], "en"))
+        self.assertEqual([item["item"] for item in crumbs["itemListElement"]],
+                         ["http://testserver/en/", "http://testserver/en/projects/", "http://testserver" + address])
+
+    def test_static_names_fall_back_before_collectstatic(self):
+        from django.contrib.staticfiles.storage import staticfiles_storage
+        self.assertEqual(staticfiles_storage.url("css/site.css"), "/static/css/site.css")
 
     def test_not_found_and_previews_are_not_indexed(self):
         self.assertContains(self.client.get("/missing/"), '<meta name="robots" content="noindex">', status_code=404)

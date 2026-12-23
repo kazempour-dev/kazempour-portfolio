@@ -26,11 +26,12 @@
   <link rel="icon" href="{% static 'img/icon-192.png' %}" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="{% static 'img/apple-touch-icon.png' %}">
   <link rel="manifest" href="{% url 'web_manifest' %}">
-  <link rel="preload" href="{% static 'fonts/' %}{% if LANGUAGE_BIDI %}Vazirmatn{% else %}Inter{% endif %}-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{% if LANGUAGE_BIDI %}{% static 'fonts/Vazirmatn-Regular.woff2' %}{% else %}{% static 'fonts/Inter-Regular.woff2' %}{% endif %}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{% static 'css/site.css' %}?v=20261221-1">
   <script src="{% static 'js/language-menu.js' %}" defer></script>
   <script src="{% static 'js/motion.js' %}?v=20261221-1" defer></script>
   {% if person_schema %}<script type="application/ld+json">{{ person_schema|safe }}</script>{% endif %}
+  {% if structured_data %}<script type="application/ld+json">{{ structured_data|safe }}</script>{% endif %}
 </head>
 <body>
   <a class="skip-link" href="#main-content">{% translate 'Skip to content' %}</a>

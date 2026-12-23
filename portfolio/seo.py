@@ -111,6 +111,50 @@ def person_schema(request, profile, contacts, skills):
     return json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
 
 
+def _script(data):
+    # json.dumps does not escape "</": make the block impossible to close early.
+    return json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
+
+
+def website_schema(request, profile):
+    """Lets search engines show the site under its owner's name."""
+    home = request.build_absolute_uri("/")
+    name = proper(profile.full_name) if profile and profile.full_name else request.get_host()
+    return _script({"@context": "https://schema.org", "@type": "WebSite", "name": name, "url": home,
+                    "inLanguage": list(LANGUAGES), "author": {"@type": "Person", "name": name, "url": home}})
+
+
+def project_schema(request, project, profile, image=None):
+    """A case study as a creative work by the site's owner, with its place in the site."""
+    home = request.build_absolute_uri("/")
+    page = request.build_absolute_uri(request.path)
+    title = project.display_title["text"]
+    work = {"@type": "CreativeWork", "name": title, "headline": title, "url": page,
+            "description": describe(project.display_summary["text"], 300),
+            "inLanguage": (translation.get_language() or "fr").split("-")[0],
+            "dateModified": project.updated_at.isoformat()}
+    if project.published_at:
+        work["datePublished"] = project.published_at.isoformat()
+    if profile and profile.full_name:
+        work["author"] = {"@type": "Person", "name": proper(profile.full_name), "url": home}
+    if image:
+        work["image"] = image
+    keywords = [word.strip() for word in (project.technologies or "").split(",") if word.strip()]
+    if keywords:
+        work["keywords"] = keywords
+    links = [url for url in (project.demo_url, project.code_url) if url]
+    if links:
+        work["sameAs"] = links
+    language = translation.get_language() or "fr"
+    crumbs = {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": _("Home"),
+         "item": request.build_absolute_uri(localized_url("/", language))},
+        {"@type": "ListItem", "position": 2, "name": _("Projects"),
+         "item": request.build_absolute_uri(localized_url("/projects/", language))},
+        {"@type": "ListItem", "position": 3, "name": title, "item": page}]}
+    return _script({"@context": "https://schema.org", "@graph": [work, crumbs]})
+
+
 BOTS = ("bot", "crawl", "spider", "slurp", "preview", "monitor", "uptime", "curl", "wget", "python", "headless", "lighthouse", "facebookexternalhit", "whatsapp", "telegram")
 
 

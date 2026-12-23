@@ -1092,8 +1092,15 @@ msgstr ""
 "Les projets de %(name)s, chacun expliqué : le problème, la réalisation et ce"
 " qu’il en a appris."
 
-msgid "How to contact %(name)s."
-msgstr "Comment contacter %(name)s."
+msgid ""
+"Write to %(name)s about a website for your club, association or small "
+"business, or simply to get in touch."
+msgstr ""
+"Écrivez à %(name)s pour un site web pour votre club, votre association ou "
+"votre petite entreprise, ou simplement pour prendre contact."
+
+msgid "Python & Django in Geneva"
+msgstr "Python & Django à Genève"
 
 msgid "Visitors"
 msgstr "Visiteurs"

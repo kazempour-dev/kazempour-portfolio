@@ -6,7 +6,7 @@ from django.urls import reverse
 from django.utils.http import url_has_allowed_host_and_scheme
 from django.utils.translation import gettext as _
 from .models import ContactLink, ContentBlock, MediaAsset, Profile, Project, SiteSettings, Skill
-from .seo import page_meta, person_schema, proper
+from .seo import page_meta, person_schema, project_schema, proper, website_schema
 
 
 def site_name():
@@ -53,11 +53,12 @@ def home(request):
     blocks = ContentBlock.objects.filter(page=ContentBlock.Page.HOME, is_visible=True, is_published=True)
     buttons = blocks.filter(block_type=ContentBlock.BlockType.BUTTON)
     owner = profile()
-    title = f"{proper(owner.display_full_name['text'])} · {site_name()}" if owner and owner.full_name else site_name()
+    title = f"{proper(owner.display_full_name['text'])} · {_('Python & Django in Geneva')}" if owner and owner.full_name else site_name()
     skills = Skill.objects.all()
     return render(request, 'portfolio/home_v5.html', {'profile': owner, 'projects': featured_projects,
         'meta': page_meta(title, owner.display_tagline["text"] if owner else ""),
         'person_schema': person_schema(request, owner, ContactLink.objects.filter(is_visible=True), skills),
+        'structured_data': website_schema(request, owner),
         'buttons': buttons, 'blocks': blocks.exclude(block_type=ContentBlock.BlockType.BUTTON),
         'story_blocks': about_blocks(), 'skill_groups': skill_groups(), 'featured_projects': featured_projects,
         'has_featured_block': blocks.filter(block_type=ContentBlock.BlockType.FEATURED).exists()})
@@ -90,7 +91,8 @@ def project_detail(request, public_id):
     project = get_object_or_404(Project, public_id=public_id, status=Project.Status.PUBLISHED)
     image = request.build_absolute_uri(reverse("project_image", args=[project.public_id])) if project.image else None
     meta = page_meta(titled(project.display_title["text"], profile()), project.display_summary["text"], image=image, kind="article")
-    return render(request, 'portfolio/project_detail_v4.html', {'project': project, 'meta': meta, 'blocks': project.blocks.filter(is_visible=True, is_published=True), 'featured_projects': featured()})
+    return render(request, 'portfolio/project_detail_v4.html', {'project': project, 'meta': meta,
+        'structured_data': project_schema(request, project, profile(), image), 'blocks': project.blocks.filter(is_visible=True, is_published=True), 'featured_projects': featured()})
 
 
 @staff_member_required
@@ -116,7 +118,7 @@ def contact(request):
     owner = profile()
     name = proper(owner.display_full_name["text"]) if owner and owner.full_name else site_name()
     return render(request, 'portfolio/contact.html', {'contacts': ContactLink.objects.filter(is_visible=True),
-        'meta': page_meta(titled(_("Contact"), owner), _("How to contact %(name)s.") % {"name": name})})
+        'meta': page_meta(titled(_("Contact"), owner), _("Write to %(name)s about a website for your club, association or small business, or simply to get in touch.") % {"name": name})})
 
 
 def accessible_asset(request, pk):
