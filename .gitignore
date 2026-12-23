@@ -11,6 +11,6 @@ backups/
 design-preview/
 kazempour-content/
 kazempour-story-update/
-screenshots/
+/screenshots/
 *.sqlite3
 *.sqlite3-journal
